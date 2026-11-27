@@ -117,13 +117,26 @@ def collect_edpb(client: requests.Session) -> list[dict]:
 
 def collect_mercociudades(client: requests.Session) -> list[dict]:
     base = "https://mercociudades.org/pt-br/noticias/"
-    api = ("https://mercociudades.org/wp-json/wp/v2/posts"
-           "?per_page=50&lang=pt-br&_fields=date,link,title")
-    try:
-        posts = fetch(client, api).json()
-    except requests.HTTPError as exc:
-        if exc.response is None or exc.response.status_code != 403:
-            raise
+    # New posts are sometimes published in the general API before their
+    # Portuguese translation exists.  Read both official views and prefer
+    # /pt-br/ when they identify the same canonical story.
+    apis = (
+        "https://mercociudades.org/wp-json/wp/v2/posts?per_page=50&_fields=date,link,title",
+        "https://mercociudades.org/wp-json/wp/v2/posts?per_page=50&lang=pt-br&_fields=date,link,title",
+    )
+    posts = []
+    general_api_ok = False
+    errors = []
+    for index, api in enumerate(apis):
+        try:
+            payload = fetch(client, api).json()
+            if not isinstance(payload, list):
+                raise ValueError("A API pública de Mercociudades não retornou uma lista")
+            posts.extend(payload)
+            general_api_ok = general_api_ok or index == 0
+        except (requests.RequestException, ValueError, TypeError) as exc:
+            errors.append(exc)
+    if not posts:
         feed = "https://mercociudades.org/feed/"
         try:
             root = ElementTree.fromstring(fetch(client, feed).text)
@@ -148,15 +161,17 @@ def collect_mercociudades(client: requests.Session) -> list[dict]:
             raise ValueError("O RSS oficial de Mercociudades não retornou notícias datadas")
         complete_week = min(dates) <= (datetime.now(timezone.utc) - timedelta(days=7)).date().isoformat()
         return CollectedRows(rows, method="rss", complete_week=complete_week)
-    if not isinstance(posts, list):
-        raise ValueError("A API pública de Mercociudades não retornou uma lista")
-    rows = []
+    rows = {}
     for post in posts:
         title = post.get("title", {}).get("rendered", "")
         item = record("mercociudades", title, post.get("date", ""), post.get("link", ""), base)
         if item:
-            rows.append(item)
-    return rows
+            key = story_key(item)
+            if key not in rows or "/pt-br/" in item["url"]:
+                rows[key] = item
+    if not rows and errors:
+        raise errors[0]
+    return CollectedRows(list(rows.values()), method="api", complete_week=general_api_ok)
 
 
 class CollectedRows(list):
@@ -290,7 +305,10 @@ def run(output: Path, collectors: dict = COLLECTORS, client: requests.Session | 
                                    "seen": len(unique), "new": added,
                                    **({"method": "official_rss_after_api_403",
                                        "coverage_note": "Feed oficial com as últimas publicações; notícias anteriores ao item mais antigo não foram verificadas."}
-                                      if method == "rss" else {})})
+                                      if method == "rss" else
+                                      {"method": "official_portuguese_api_only",
+                                       "coverage_note": "A API geral não respondeu; somente publicações já traduzidas para português foram verificadas."}
+                                      if method == "api" and not complete_week else {})})
         except (requests.RequestException, ValueError, TypeError, KeyError) as exc:
             source_reports.append({"source_id": source_id, "status": "failed", "seen": 0, "new": 0,
                                    "error": f"{type(exc).__name__}: {exc}"[:400]})

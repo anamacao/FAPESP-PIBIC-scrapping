@@ -6,7 +6,7 @@ import requests
 import tempfile
 
 from scripts.fapesp_agent import parse_date, prepare_collector, normalize_records, build_dashboard, export_results
-from scripts.source_collectors import SOURCES, date_iso, metadata_date, listing, wp, record, repair_encoding, text, parliament_news, internetlab_sitemap, internetlab_html, icn_news, merge_public_records
+from scripts.source_collectors import SOURCES, date_iso, metadata_date, listing, plone, wp, record, repair_encoding, text, parliament_news, internetlab_sitemap, internetlab_html, icn_news, merge_public_records
 from bs4 import BeautifulSoup
 
 
@@ -18,6 +18,31 @@ class Response:
 
 
 class SourceCollectorTests(TestCase):
+    def test_plone_retries_smaller_official_batch_after_connection_failure(self):
+        data = {
+            "items": [{"title": "Guia sobre LAI e LGPD",
+                       "effective": "2026-11-25T11:44:51+00:00",
+                       "@id": "https://www.gov.br/anpd/++api++/pt-br/assuntos/noticias/guia-lai-lgpd",
+                       "description": "Orientação oficial"}],
+            "items_total": 701,
+            "batching": {"next": "next"},
+        }
+        s = mock.Mock()
+        s.get.side_effect = [requests.ConnectionError("connection closed"), Response(data)]
+        report = {"pages_ok": 0, "errors": [], "warnings": []}
+
+        rows = plone(s, "anpd", SOURCES["anpd"][3], 1, report)
+
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["published_date"], "2026-11-25")
+        self.assertEqual(rows[0]["url"], "https://www.gov.br/anpd/pt-br/assuntos/noticias/guia-lai-lgpd")
+        self.assertEqual(s.get.call_count, 2)
+        self.assertEqual(s.get.call_args_list[0].kwargs["params"]["b_size"], 100)
+        self.assertEqual(s.get.call_args_list[1].kwargs["params"]["b_size"], 20)
+        self.assertEqual(report["effective_page_size"], 20)
+        self.assertEqual(report["site_items_collected"], 1)
+        self.assertTrue(report["warnings"])
+
     def test_observacom_rejects_verified_spam_author_and_prunes_history(self):
         spam = {"id": 1, "author": 23, "title": {"rendered": "Casino promotion"},
                 "date": "2026-11-16T08:00:00", "link": "https://www.observacom.org/casino-promotion"}

@@ -292,15 +292,31 @@ def internetlab_sitemap(s, sid, report, details=12):
 
 def plone(s, sid, endpoint, pages, report):
     rows=[]
+    page_size = 100
     for page in range(pages or 1000):
+        params={"portal_type":"News Item", "sort_on":"effective", "sort_order":"descending",
+                "b_size":page_size, "b_start":page*page_size,
+                "metadata_fields":["effective","description"]}
         try:
-            data=fetch(s, endpoint, headers={"Accept":"application/json"}, params={"portal_type":"News Item",
-                "sort_on":"effective", "sort_order":"descending", "b_size":100, "b_start":page*100,
-                "metadata_fields":["effective","description"]}).json()
+            data=fetch(s, endpoint, headers={"Accept":"application/json"}, params=params).json()
         except (requests.RequestException, ValueError) as exc:
             if not rows:
-                raise
-            report["errors"].append(f"Página {page+1}: {exc}"[:250]);break
+                # Gov.br occasionally closes the larger response before it is
+                # complete.  A smaller request to the same official API still
+                # verifies the newest records and is explicitly reported as a
+                # partial snapshot.
+                page_size = 20
+                params = {**params, "b_size": page_size, "b_start": 0}
+                try:
+                    data=fetch(s, endpoint, headers={"Accept":"application/json"}, params=params).json()
+                except (requests.RequestException, ValueError):
+                    raise exc
+                report["warnings"].append(
+                    "Lote de 100 itens indisponível; a API oficial foi repetida com 20 itens"
+                )
+                report["effective_page_size"] = page_size
+            else:
+                report["errors"].append(f"Página {page+1}: {exc}"[:250]);break
         items=data.get("items",[])
         report["pages_ok"]+=1
         total=data.get("items_total",len(items));report["site_total_records"]=total
@@ -308,6 +324,7 @@ def plone(s, sid, endpoint, pages, report):
             rows.append(record(sid,item.get("title"),item.get("effective"),str(item.get("@id","")).replace("/++api++/","/"),item.get("description")))
         if not data.get("batching",{}).get("next") or not items:
             break
+    report["site_items_collected"] = len(rows)
     report["coverage"]="API pública Plone, ordenada por publicação; até 100 itens por página"
     if report.get("site_total_records",0)>len(rows):
         report["warnings"].append("Limite de páginas atingido; o histórico da API não foi coletado por completo")

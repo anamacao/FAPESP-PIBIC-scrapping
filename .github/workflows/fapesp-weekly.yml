@@ -148,5 +148,14 @@ jobs:
         shell: bash
         run: |
           python scripts/fapesp_weekly.py --check-report data/runs/latest.json
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          report = json.loads(Path('data/unified/diagnostico.json').read_text(encoding='utf-8'))
+          failed = [source['source_id'] for source in report.get('sources', [])
+                    if source.get('status') in {'failed', 'empty'}]
+          if failed:
+              raise SystemExit('Fontes públicas sem coleta verificada: ' + ', '.join(sorted(failed)))
+          PY
           test "${{ steps.collect.outputs.exit_code }}" = "0"
           test "${{ steps.analysis.outputs.exit_code }}" = "0"

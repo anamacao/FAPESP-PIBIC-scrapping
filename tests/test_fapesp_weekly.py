@@ -55,6 +55,10 @@ class WeeklyTest(unittest.TestCase):
                 {"date": "2026-09-24T12:45:32", "link": "https://mercociudades.org/pt-br/noticia/2",
                  "title": {"rendered": "Mercocidades"}}
             ],
+            "https://mercociudades.org/wp-json/wp/v2/posts?per_page=50&_fields=date,link,title": [
+                {"date": "2026-09-24T12:45:32", "link": "https://mercociudades.org/noticia/2",
+                 "title": {"rendered": "Mercociudades"}}
+            ],
             "https://www12.senado.leg.br/noticias/ultimas":
                 '<ol class="lista-resultados"><li><a href="/noticias/materias/2026/09/23/x">Senado</a>'
                 '<span class="text-muted normalis hidden-xs">23/09/2026 09h00</span></li></ol>',
@@ -88,7 +92,10 @@ class WeeklyTest(unittest.TestCase):
             self.assertEqual(latest["notebooks"]["syntax_ok"], latest["notebooks"]["count"])
 
     def test_mercociudades_official_rss_after_api_403(self):
-        api = "https://mercociudades.org/wp-json/wp/v2/posts?per_page=50&lang=pt-br&_fields=date,link,title"
+        apis = {
+            "https://mercociudades.org/wp-json/wp/v2/posts?per_page=50&_fields=date,link,title",
+            "https://mercociudades.org/wp-json/wp/v2/posts?per_page=50&lang=pt-br&_fields=date,link,title",
+        }
         feed = "https://mercociudades.org/feed/"
         rss = '''<?xml version="1.0"?><rss version="2.0"><channel>
           <item><title>Notícia recente</title><link>https://mercociudades.org/noticia-recente/</link>
@@ -99,7 +106,7 @@ class WeeklyTest(unittest.TestCase):
 
         class FeedClient:
             def get(self, url, timeout):
-                return Forbidden("") if url == api else Response(rss)
+                return Forbidden("") if url in apis else Response(rss)
 
         rows = collect_mercociudades(FeedClient())
         self.assertEqual(len(rows), 2)
@@ -111,6 +118,23 @@ class WeeklyTest(unittest.TestCase):
                          client=FeedClient())
             self.assertEqual(report["sources"][0]["status"], "ok")
             self.assertEqual(report["sources"][0]["method"], "official_rss_after_api_403")
+
+    def test_mercociudades_general_api_keeps_item_without_translation(self):
+        general = "https://mercociudades.org/wp-json/wp/v2/posts?per_page=50&_fields=date,link,title"
+        portuguese = "https://mercociudades.org/wp-json/wp/v2/posts?per_page=50&lang=pt-br&_fields=date,link,title"
+        client = Client({
+            general: [{"date": "2026-11-26T09:00:00",
+                       "link": "https://mercociudades.org/reunion-regional/",
+                       "title": {"rendered": "Reunión regional"}}],
+            portuguese: [],
+        })
+
+        rows = collect_mercociudades(client)
+
+        self.assertEqual(len(rows), 1)
+        self.assertEqual(rows[0]["published_date"], "2026-11-26")
+        self.assertEqual(rows[0]["url"], "https://mercociudades.org/reunion-regional/")
+        self.assertTrue(rows.complete_week)
 
     def test_mercociudades_api_and_feed_share_one_history_record(self):
         portuguese = {"source_id": "mercociudades", "title": "Encontro regional",
