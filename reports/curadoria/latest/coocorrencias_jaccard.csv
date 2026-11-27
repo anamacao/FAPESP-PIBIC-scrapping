@@ -1,38 +1,38 @@
 ﻿termo_1,termo_2,documentos,jaccard
-Governança digital,Internet,11,0.1078
-Internet,Proteção infantil,9,0.0652
-Inteligência artificial,Internet,8,0.0311
-Internet,Plataformas,5,0.0394
-Inteligência artificial,Moderação,5,0.0301
+Governança digital,Internet,11,0.1038
+Inteligência artificial,Internet,9,0.0344
+Internet,Proteção infantil,9,0.0629
+Internet,Plataformas,5,0.0382
+Inteligência artificial,Moderação,5,0.0298
 EDPB,União Europeia,4,0.2353
 EDPB,Proteção de dados,4,0.1429
-Inteligência artificial,Proteção infantil,4,0.0194
-Inteligência artificial,Soberania digital,3,0.0179
-Internet,Proteção de dados,3,0.0263
-Privacidade,Proteção infantil,3,0.0577
+Inteligência artificial,Proteção infantil,4,0.0191
+Inteligência artificial,Soberania digital,3,0.0176
+Internet,Proteção de dados,3,0.0254
+Privacidade,Proteção infantil,3,0.0566
 Proteção de dados,União Europeia,3,0.1667
-ANPD,Proteção infantil,3,0.0566
+ANPD,Proteção infantil,3,0.0556
 Adequação,EDPB,2,0.125
-Inteligência artificial,Plataformas,2,0.0104
-Algoritmos,Inteligência artificial,2,0.012
+Inteligência artificial,Plataformas,2,0.0103
+Algoritmos,Inteligência artificial,2,0.0118
 EDPB,GDPR,2,0.1176
-Inteligência artificial,Privacidade,2,0.0117
+Inteligência artificial,Privacidade,2,0.0116
 Adequação,União Europeia,1,0.1667
 Plataformas,Privacidade,1,0.0256
-Plataformas,Proteção infantil,1,0.0132
+Plataformas,Proteção infantil,1,0.013
 ANPD,Governança digital,1,0.0476
-ANPD,Internet,1,0.0091
+ANPD,Internet,1,0.0088
 DSA,EDPB,1,0.0625
 DSA,GDPR,1,0.3333
 ANPD,Proteção de dados,1,0.04
-Inteligência artificial,Proteção de dados,1,0.0056
-Proteção de dados,Proteção infantil,1,0.0164
+Inteligência artificial,Proteção de dados,1,0.0055
+Proteção de dados,Proteção infantil,1,0.0161
 Privacidade,Proteção de dados,1,0.0417
-EDPB,Inteligência artificial,1,0.0056
-Internet,Privacidade,1,0.0092
-Internet,Soberania digital,1,0.0093
-EDPB,Internet,1,0.0086
-Internet,União Europeia,1,0.0095
+EDPB,Inteligência artificial,1,0.0055
+Internet,Privacidade,1,0.0088
+Internet,Soberania digital,1,0.009
+EDPB,Internet,1,0.0083
+Internet,União Europeia,1,0.0092
 GDPR,Proteção de dados,1,0.0556
 GDPR,União Europeia,1,0.1429
-Algoritmos,Internet,1,0.0095
+Algoritmos,Internet,1,0.0092

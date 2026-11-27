@@ -1,40 +1,40 @@
 # Curadoria FAPESP — resumo automático
 
-Janela: 2026-11-14 a 2026-11-20 (America/Sao_Paulo).
+Janela: 2026-11-21 a 2026-11-27 (America/Sao_Paulo).
 Escopo textual: title. Regras lexicais editáveis; sem API de IA.
 
 ## Base e cobertura
 
-- scrapers: 793 registros; 25 publicações datadas na janela; 9 candidatas lexicais na janela.
+- scrapers: 816 registros; 22 publicações datadas na janela; 6 candidatas lexicais na janela.
 
 ## Até cinco publicações para leitura
 
 Ordem: termos (até 5 pontos), eixos (2 por eixo, até 6), seleção prévia no catálogo (3) e diversidade de eixos (2 por eixo ainda não coberto). A pontuação orienta a leitura.
 
-1. EDPB and DPAs from countries and organisation with EU adequacy decision take stock of progress and set 2027 priorities
-   - Publicação: 2026-11-19 · EDPB
-   - Fonte: https://www.edpb.europa.eu/news/edpb-and-dpas-from-countries-and-organisation-with-eu-adequacy-decision-take-stock-of-progress_en
-   - Critério: Termos identificados: Adequação, EDPB, União Europeia. Eixos: GDPR/LGPD e proteção de dados.
+1. CGI.br, dig.ia e Abrint pedem Internet aberta e separada de telecom
+   - Publicação: 2026-11-25 · NIC.br
+   - Fonte: https://www.nic.br/noticia/na-midia/cgi-br-dig-ia-e-abrint-pedem-internet-aberta-e-separada-de-telecom/
+   - Critério: Termos identificados: Inteligência artificial, Internet. Eixos: IA e proteção de dados.
 
-2. Apenas 25% das escolas particulares têm guia sobre uso de IA às vésperas das matrículas para 2027
-   - Publicação: 2026-11-18 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/apenas-25-das-escolas-particulares-tem-guia-sobre-uso-de-ia-as-vesperas-das-matriculas-para-2027/
+2. Ministra Esther Dweck destaca papel de dados e IA na consolidação de um governo digital proativo e próximo das pessoas
+   - Publicação: 2026-11-24 · NIC.br
+   - Fonte: https://www.nic.br/noticia/na-midia/ministra-esther-dweck-destaca-papel-de-dados-e-ia-na-consolidacao-de-um-governo-digital-proativo-e-proximo-das-pessoas/
    - Critério: Termos identificados: Inteligência artificial. Eixos: IA e proteção de dados.
 
-3. Exposição de Fernando Henrique Cardoso nas redes sociais reacende debate sobre privacidade
-   - Publicação: 2026-11-16 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/exposicao-de-fernando-henrique-cardoso-nas-redes-sociais-reacende-debate-sobre-privacidade/
-   - Critério: Termos identificados: Privacidade, Plataformas. Eixos: GDPR/LGPD e proteção de dados.
+3. Governo corre por lei de cibersegurança após ataques e esbarra na baixa adesão de controles
+   - Publicação: 2026-11-26 · NIC.br
+   - Fonte: https://www.nic.br/noticia/na-midia/governo-corre-por-lei-de-ciberseguranca-apos-ataques-e-esbarra-na-baixa-adesao-de-controles/
+   - Critério: Termos identificados: Internet. Eixos: revisão temática necessária.
 
-4. Pesquisa aponta falhas na proteção de dados pessoais em prefeituras brasileiras
-   - Publicação: 2026-11-19 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/pesquisa-aponta-falhas-na-protecao-de-dados-pessoais-em-prefeituras-brasileiras/
-   - Critério: Termos identificados: Proteção de dados. Eixos: GDPR/LGPD e proteção de dados.
+4. Entidades lançam carta em defesa da Internet aberta e pedem distinção entre Internet e telecom
+   - Publicação: 2026-11-26 · NIC.br
+   - Fonte: https://www.nic.br/noticia/na-midia/entidades-lancam-carta-em-defesa-da-internet-aberta-e-pedem-distincao-entre-internet-e-telecom/
+   - Critério: Termos identificados: Internet. Eixos: revisão temática necessária.
 
-5. Black Friday acende alerta para golpes e uso indevido de dados pessoais
-   - Publicação: 2026-11-16 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/i-black-friday-i-acende-alerta-para-golpes-e-uso-indevido-de-dados-pessoais/
-   - Critério: Termos identificados: Proteção de dados. Eixos: GDPR/LGPD e proteção de dados.
+5. Entidades defendem distinção entre Internet e telecom nas políticas públicas
+   - Publicação: 2026-11-25 · NIC.br
+   - Fonte: https://www.nic.br/noticia/na-midia/entidades-defendem-distincao-entre-internet-e-telecom-nas-politicas-publicas/
+   - Critério: Termos identificados: Internet. Eixos: revisão temática necessária.
 
 
 ## Cuidados de interpretação
