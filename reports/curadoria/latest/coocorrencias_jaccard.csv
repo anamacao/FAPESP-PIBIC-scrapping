@@ -1,27 +1,27 @@
 ﻿termo_1,termo_2,documentos,jaccard
-Governança digital,Internet,11,0.1038
-Inteligência artificial,Internet,9,0.0344
-Internet,Proteção infantil,9,0.0629
-Internet,Plataformas,5,0.0382
-Inteligência artificial,Moderação,5,0.0298
+Governança digital,Internet,11,0.1028
+Inteligência artificial,Internet,9,0.0341
+Internet,Proteção infantil,9,0.0625
+Internet,Plataformas,5,0.0379
+Inteligência artificial,Moderação,5,0.0296
 EDPB,União Europeia,4,0.2353
 EDPB,Proteção de dados,4,0.1429
-Inteligência artificial,Proteção infantil,4,0.0191
-Inteligência artificial,Soberania digital,3,0.0176
-Internet,Proteção de dados,3,0.0254
+Inteligência artificial,Proteção infantil,4,0.019
+Inteligência artificial,Soberania digital,3,0.0175
+Internet,Proteção de dados,3,0.0252
 Privacidade,Proteção infantil,3,0.0566
 Proteção de dados,União Europeia,3,0.1667
 ANPD,Proteção infantil,3,0.0556
 Adequação,EDPB,2,0.125
-Inteligência artificial,Plataformas,2,0.0103
+Inteligência artificial,Plataformas,2,0.0102
 Algoritmos,Inteligência artificial,2,0.0118
 EDPB,GDPR,2,0.1176
-Inteligência artificial,Privacidade,2,0.0116
+Inteligência artificial,Privacidade,2,0.0115
 Adequação,União Europeia,1,0.1667
 Plataformas,Privacidade,1,0.0256
 Plataformas,Proteção infantil,1,0.013
 ANPD,Governança digital,1,0.0476
-ANPD,Internet,1,0.0088
+ANPD,Internet,1,0.0087
 DSA,EDPB,1,0.0625
 DSA,GDPR,1,0.3333
 ANPD,Proteção de dados,1,0.04
@@ -30,9 +30,9 @@ Proteção de dados,Proteção infantil,1,0.0161
 Privacidade,Proteção de dados,1,0.0417
 EDPB,Inteligência artificial,1,0.0055
 Internet,Privacidade,1,0.0088
-Internet,Soberania digital,1,0.009
+Internet,Soberania digital,1,0.0089
 EDPB,Internet,1,0.0083
-Internet,União Europeia,1,0.0092
+Internet,União Europeia,1,0.0091
 GDPR,Proteção de dados,1,0.0556
 GDPR,União Europeia,1,0.1429
-Algoritmos,Internet,1,0.0092
+Algoritmos,Internet,1,0.0091

@@ -1,12 +1,12 @@
 ﻿palavra,ocorrencias,documentos
-internet,95,94
+internet,96,95
 digital,63,63
 uso,38,38
-inteligencia,36,36
+inteligencia,37,37
+artificial,36,36
 eca,35,35
-artificial,35,35
 debate,26,26
-cgi,24,24
+cgi,25,25
 redes,23,23
 sociais,22,22
 criancas,22,22
@@ -26,6 +26,7 @@ data,12,11
 usuarios,12,12
 orgaos,12,12
 publicos,12,12
+saude,11,11
 ciberseguranca,11,11
 forum,11,11
 online,11,11
@@ -36,7 +37,6 @@ cada,11,11
 seminario,10,8
 nic,10,10
 cert,10,10
-saude,10,10
 nova,10,10
 usam,10,10
 empresas,10,10
@@ -56,6 +56,7 @@ cetic,8,8
 era,8,8
 usa,8,8
 generativa,8,8
+desafios,7,7
 pessoais,7,7
 riscos,7,7
 escola,7,7
@@ -73,7 +74,6 @@ guidelines,6,6
 ambiente,6,6
 muda,6,6
 alunos,6,6
-desafios,6,6
 risco,6,6
 terco,6,6
 tic,6,6

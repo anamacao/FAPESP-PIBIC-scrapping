@@ -5,7 +5,7 @@ Escopo textual: title. Regras lexicais editáveis; sem API de IA.
 
 ## Base e cobertura
 
-- scrapers: 817 registros; 23 publicações datadas na janela; 6 candidatas lexicais na janela.
+- scrapers: 824 registros; 30 publicações datadas na janela; 8 candidatas lexicais na janela.
 
 ## Até cinco publicações para leitura
 
@@ -16,24 +16,24 @@ Ordem: termos (até 5 pontos), eixos (2 por eixo, até 6), seleção prévia no 
    - Fonte: https://www.nic.br/noticia/na-midia/cgi-br-dig-ia-e-abrint-pedem-internet-aberta-e-separada-de-telecom/
    - Critério: Termos identificados: Inteligência artificial, Internet. Eixos: IA e proteção de dados.
 
-2. Ministra Esther Dweck destaca papel de dados e IA na consolidação de um governo digital proativo e próximo das pessoas
+2. Webinário aborda aplicações e desafios da inteligência artificial na saúde
+   - Publicação: 2026-11-27 · NIC.br
+   - Fonte: https://www.nic.br/noticia/na-midia/webinario-aborda-aplicacoes-e-desafios-da-inteligencia-artificial-na-saude/
+   - Critério: Termos identificados: Inteligência artificial. Eixos: IA e proteção de dados.
+
+3. Ministra Esther Dweck destaca papel de dados e IA na consolidação de um governo digital proativo e próximo das pessoas
    - Publicação: 2026-11-24 · NIC.br
    - Fonte: https://www.nic.br/noticia/na-midia/ministra-esther-dweck-destaca-papel-de-dados-e-ia-na-consolidacao-de-um-governo-digital-proativo-e-proximo-das-pessoas/
    - Critério: Termos identificados: Inteligência artificial. Eixos: IA e proteção de dados.
 
-3. Governo corre por lei de cibersegurança após ataques e esbarra na baixa adesão de controles
+4. CGI.br critica planos que bloqueiam Internet, mas mantêm alguns apps
+   - Publicação: 2026-11-27 · NIC.br
+   - Fonte: https://www.nic.br/noticia/na-midia/cgi-br-critica-planos-que-bloqueiam-internet-mas-mantem-alguns-apps/
+   - Critério: Termos identificados: Internet. Eixos: revisão temática necessária.
+
+5. Governo corre por lei de cibersegurança após ataques e esbarra na baixa adesão de controles
    - Publicação: 2026-11-26 · NIC.br
    - Fonte: https://www.nic.br/noticia/na-midia/governo-corre-por-lei-de-ciberseguranca-apos-ataques-e-esbarra-na-baixa-adesao-de-controles/
-   - Critério: Termos identificados: Internet. Eixos: revisão temática necessária.
-
-4. Entidades lançam carta em defesa da Internet aberta e pedem distinção entre Internet e telecom
-   - Publicação: 2026-11-26 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/entidades-lancam-carta-em-defesa-da-internet-aberta-e-pedem-distincao-entre-internet-e-telecom/
-   - Critério: Termos identificados: Internet. Eixos: revisão temática necessária.
-
-5. Entidades defendem distinção entre Internet e telecom nas políticas públicas
-   - Publicação: 2026-11-25 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/entidades-defendem-distincao-entre-internet-e-telecom-nas-politicas-publicas/
    - Critério: Termos identificados: Internet. Eixos: revisão temática necessária.
 
 
