@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T19:12:43+00:00",
+  "generated_at": "2026-12-04T19:54:34+00:00",
   "as_of": "2026-12-04",
   "window_start": "2026-11-28",
   "days": 7,
@@ -10,17 +10,17 @@
   "inputs": {
     "scrapers": {
       "path": "/home/runner/work/FAPESP-PIBIC-scrapping/FAPESP-PIBIC-scrapping/data/news.csv",
-      "sha256": "3305f38aeeeb214f7d125c9149ea6e4f2ee83759563973a53d22bdc99d09b374"
+      "sha256": "a195193e54b43304984f74d7a744993bb232fccb2fa5fe6e5e80d91fb8d17c24"
     }
   },
   "corpus": {
     "scrapers": {
-      "input_rows": 859,
+      "input_rows": 861,
       "duplicates_removed": 0,
       "invalid_records": 0,
-      "documents": 859,
+      "documents": 861,
       "candidates": 371,
-      "published_window": 34,
+      "published_window": 36,
       "candidates_window": 9,
       "candidates_previous_window": 8,
       "without_exact_date": 0,
@@ -31,10 +31,10 @@
   "warnings": [
     "O catálogo da curadoria não foi fornecido: estas saídas cobrem somente as notícias dos scrapers."
   ],
-  "collection_generated_at": "2026-12-04T19:12:27+00:00",
+  "collection_generated_at": "2026-12-04T19:54:17+00:00",
   "method": "Correspondências lexicais com sinônimos; multilabel; URL canônica deduplicada por corpus; publicação distinta de primeira detecção.",
   "interactive_dashboard": "painel_interativo.html",
   "shortlist_count": 5,
-  "combined_unique_documents": 859,
-  "dashboard_sha256": "2530b5b388f756b11f2513d5d2cf751d69f14adcdcf6a241117a378e7c3d6798"
+  "combined_unique_documents": 861,
+  "dashboard_sha256": "7613efaad56e0193d178bb286adb1d02e70ba8339ccfecc4b0f3330994ce23cd"
 }
