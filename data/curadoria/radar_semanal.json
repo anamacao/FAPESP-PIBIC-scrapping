@@ -1,75 +1,1513 @@
 {
   "schema_version": 1,
   "updated_at": "2026-12-04",
-  "description": "Seleção editorial do Radar de governança digital; não integra data/news.csv e não é contagem dos scrapers.",
+  "description": "Arquivo das seleções editoriais do Radar de governança digital desde 28/08/2026; não integra data/news.csv nem mede as coletas dos scrapers. Os 70 itens do catálogo foram atribuídos às edições do radar, somados a cinco itens que não entraram no catálogo. A data da edição não substitui a data de publicação.",
+  "source_catalog": "Catálogo de fontes FAPESP (arquivo de pesquisa; edição consultada em 04/12/2026)",
   "editions": [
+    {
+      "edition_date": "2026-08-28",
+      "items": [
+        {
+          "title": "Metodologia de testagem do Sandbox Regulatório em IA e Proteção de Dados",
+          "author_or_institution": "Agência Nacional de Proteção de Dados (ANPD), com metodologia desenvolvida pelo CIAAM/USP",
+          "publication_date": "2026-08-19",
+          "publication_date_precision": "day",
+          "publication_date_note": "19 de agosto de 2026",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-metodologia-de-testagem-do-sandbox-regulatorio-em-inteligencia-artificial-e-protecao-de-dados",
+          "type": "metodologia institucional oficial",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "evidência de que a ANPD transforma princípios de gestão de riscos, transparência e accountability em procedimentos próprios de experimentação regulatória.",
+          "evidence_class": "evidência documental primária; a leitura como tradução de padrões europeus é interpretação da pesquisa.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Ata nº 01/2026 do Grupo Agenda Digital do Mercosul",
+          "author_or_institution": "Grupo Agenda Digital do Mercosul",
+          "publication_date": "2026-04-30",
+          "publication_date_precision": "day",
+          "publication_date_note": "30 de abril de 2026",
+          "url": "https://calendario.mercosur.int/simfiles/docreuniones/111473_GAD_2026_ACTA01_ES.pdf",
+          "type": "ata oficial regional",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "prova documental de articulação regional entre autoridades de proteção de dados e/ou inteligência artificial; permite investigar o papel efetivo do Brasil na circulação de práticas.",
+          "evidence_class": "evidência documental primária; liderança brasileira precisa ser demonstrada por comparação com outras atas e propostas.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Decisões recíprocas de adequação entre Brasil e União Europeia",
+          "author_or_institution": "Comissão Europeia e ANPD",
+          "publication_date": "2026-01-26",
+          "publication_date_precision": "day",
+          "publication_date_note": "26 de janeiro de 2026",
+          "url": "https://ec.europa.eu/commission/presscorner/detail/ro/ip_26_229",
+          "type": "decisão oficial de adequação em proteção de dados",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC",
+            "UE–Mercosul"
+          ],
+          "summary": "",
+          "research_relevance": "marco central para demonstrar a passagem da influência do GDPR sobre a LGPD para um reconhecimento jurídico recíproco, com efeitos sobre fluxos de dados e interoperabilidade.",
+          "evidence_class": "evidência documental primária da convergência reconhecida; o efeito de “ponte” para o Mercosul permanece hipótese.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Parceria Digital Brasil–União Europeia",
+          "author_or_institution": "Governo brasileiro e Comissão Europeia",
+          "publication_date": "2026-06-12",
+          "publication_date_precision": "day",
+          "publication_date_note": "12 de junho de 2026",
+          "url": "https://aplicacao.itamaraty.gov.br/ApiConcordia/Documento/download/34485",
+          "type": "instrumento bilateral oficial",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC",
+            "UE–Mercosul"
+          ],
+          "summary": "",
+          "research_relevance": "principal evidência do Brasil como interlocutor estratégico da UE em dados, IA, plataformas, cibersegurança e infraestrutura; permite examinar a articulação entre bilateralismo e inter-regionalismo UE–Mercosul.",
+          "evidence_class": "evidência documental primária; a função mediadora do Brasil é interpretação a testar por resultados posteriores.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Open Veins of Algorithmic Auditing: Why AI Assessment Lags Behind Its Deployment in the Global South",
+          "author_or_institution": "Gemma Galdon Clavell e Alexandra Magaard",
+          "publication_date": "2026-07-23",
+          "publication_date_precision": "day",
+          "publication_date_note": "23 de julho de 2026",
+          "url": "https://arxiv.org/abs/2607.21317",
+          "type": "working paper/preprint",
+          "category": "artigo acadêmico",
+          "themes": [
+            "IA e dados",
+            "Sul Global"
+          ],
+          "summary": "",
+          "research_relevance": "contraponto ao argumento de difusão normativa: aproximação legal não garante capacidade de auditoria, fiscalização nem produção autônoma de evidências.",
+          "evidence_class": "evidência empírica e interpretação acadêmica preliminares.",
+          "access": "aberto; sem indicação de revisão por pares.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-09-04",
+      "items": [
+        {
+          "title": "Tomadas de subsídios para as agendas regulatórias da ANPD",
+          "author_or_institution": "ANPD",
+          "publication_date": "2026-09-01",
+          "publication_date_precision": "day",
+          "publication_date_note": "1º de setembro de 2026",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-abre-ts-agenda-regulatoria-e-avaliacao-de-resultado-regulatorio",
+          "type": "consulta pública e documentos regulatórios",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "mostra como a Agência pretende avaliar IA, decisões automatizadas, reconhecimento facial, proteção infantil, plataformas e transferências internacionais de dados.",
+          "evidence_class": "evidência documental primária; a futura circulação regional dessas práticas ainda precisa ser verificada.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Monitoramento de provedores de IA e plataformas digitais — Nota Técnica nº 58/2026",
+          "author_or_institution": "ANPD",
+          "publication_date": "2026-08-19",
+          "publication_date_precision": "day",
+          "publication_date_note": "19 de agosto de 2026",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/processo-02-sei_00261-005032_2026_78.pdf/%40%40display-file/file",
+          "type": "processo oficial de fiscalização",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "estudo de caso para conectar LGPD, IA, moderação de conteúdo, segurança digital e deveres das plataformas em uma arquitetura regulatória brasileira transversal.",
+          "evidence_class": "evidência documental primária; a ideia de modelo híbrido brasileiro é interpretação analítica.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "International Regulatory Cooperation and Services Trade: Argentina and Uruguay Adequacy Decisions on Data Protection",
+          "author_or_institution": "Martina F. Ferracane, Bernard Hoekman, Filippo Santi e Erik van der Marel",
+          "publication_date": "2026",
+          "publication_date_precision": "year",
+          "publication_date_note": "2026",
+          "url": "https://economia.lse.ac.uk/articles/10.31389/eco.543",
+          "type": "artigo acadêmico, *Economía LACEA Journal*",
+          "category": "artigo acadêmico",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados"
+          ],
+          "summary": "",
+          "research_relevance": "oferece comparação regional indispensável entre Brasil, Argentina e Uruguai e esclarece limites jurídicos do “clube de adequação” europeu.",
+          "evidence_class": "evidência empírica e interpretação acadêmica.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Towards AI Regulation in Brazil: Past Policies, Future Paths, and Present Uncertainties",
+          "author_or_institution": "Luca Belli, Filipe Medon e Walter Britto Gaspar",
+          "publication_date": "2026-02-24",
+          "publication_date_precision": "day",
+          "publication_date_note": "24 de fevereiro de 2026",
+          "url": "https://www.researchgate.net/publication/401206626_Towards_AI_Regulation_in_Brazil_Past_Policies_Future_Paths_and_Present_Uncertainties",
+          "type": "capítulo acadêmico do *Oxford Handbook of Algorithmic Governance and the Law*",
+          "category": "artigo acadêmico",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "base para distinguir adaptação brasileira e reprodução do AI Act, conectando regulação algorítmica, proteção de dados e participação social.",
+          "evidence_class": "interpretação acadêmica; o processo legislativo pode exigir atualização.",
+          "access": "versão pública disponibilizada por autor; edição Oxford pode ser restrita.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "“Soberania digital não é autossuficiência nem isolamento tecnológico”",
+          "author_or_institution": "entrevista com Esther Dweck, ministra da Gestão e da Inovação em Serviços Públicos",
+          "publication_date": "2026-08-29",
+          "publication_date_precision": "day",
+          "publication_date_note": "29 de agosto de 2026",
+          "url": "https://www1.folha.uol.com.br/mercado/2026/08/soberania-digital-nao-e-autossuficiencia-nem-isolamento-tecnologico-diz-esther-dweck.shtml",
+          "type": "entrevista de política pública",
+          "category": "notícia/entrevista",
+          "themes": [
+            "IA e dados"
+          ],
+          "summary": "",
+          "research_relevance": "fonte primária do discurso governamental sobre autonomia, parcerias estratégicas e posicionamento entre diferentes polos tecnológicos.",
+          "evidence_class": "evidencia a posição declarada do governo, não sua capacidade material ou influência efetiva.",
+          "access": "restrito a assinantes.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-09-11",
+      "items": [
+        {
+          "title": "The Digital Trade Data Heist: Trade Agreement Limits on Data Transfer and Storage Regulation Could Undercut Data Governance",
+          "author_or_institution": "South Centre",
+          "publication_date": "2026-05-29",
+          "publication_date_precision": "day",
+          "publication_date_note": "29 de maio de 2026",
+          "url": "https://www.southcentre.int/research-paper-234-29-may-2026/",
+          "type": "Research Paper nº 234",
+          "category": "relatório/análise",
+          "themes": [
+            "Sul Global",
+            "GDPR/LGPD"
+          ],
+          "summary": "",
+          "research_relevance": "perspectiva do Sul Global sobre as tensões entre comércio digital, circulação de dados, autonomia regulatória e compromissos do Mercosul.",
+          "evidence_class": "análise institucional independente baseada em documentos; conclusões sobre perda de espaço regulatório são interpretações dos autores.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Global Index on Responsible AI: 2026 Report",
+          "author_or_institution": "Rachel Adams, Fola Adeleke, Ayantola Alayande, Selamawit Engida Abdella, Ana Florido, Nicolás Grossman e Leah Junck",
+          "publication_date": "2026-07-16",
+          "publication_date_precision": "day",
+          "publication_date_note": "16 de julho de 2026",
+          "url": "https://arxiv.org/abs/2607.14782",
+          "type": "relatório internacional comparativo",
+          "category": "relatório/análise",
+          "themes": [
+            "IA e dados"
+          ],
+          "summary": "",
+          "research_relevance": "fornece indicadores para comparar capacidade institucional, instrumentos vinculantes e participação social no Brasil, no Mercosul e em outros países do Sul Global.",
+          "evidence_class": "evidência quantitativa acompanhada de interpretação institucional; dados vão até setembro de 2025.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Navigating the Sociotechnical Imaginaries of Brazilian Tech Workers",
+          "author_or_institution": "Kenzo Soares Seto",
+          "publication_date": "2026-01-09",
+          "publication_date_precision": "day",
+          "publication_date_note": "9 de janeiro de 2026",
+          "url": "https://arxiv.org/abs/2601.05961",
+          "type": "capítulo/preprint acadêmico",
+          "category": "artigo acadêmico",
+          "themes": [
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "incorpora atores privados e mostra como profissionais brasileiros traduzem, resistem ou modificam padrões internacionais na implementação.",
+          "evidence_class": "evidência qualitativa e interpretação acadêmica; amostra de 26 entrevistas.",
+          "access": "aberto; revisão por pares não confirmada.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Mapping Emerging Climate Misinformation Playbooks in the Global South",
+          "author_or_institution": "Marcelo Sartori Locatelli, Wenchao Dong, Pedro Loures Alzamora, Pedro Dutenhefner, Wagner Meira, Meeyoung Cha e Virgilio Almeida",
+          "publication_date": "2026-04-27",
+          "publication_date_precision": "day",
+          "publication_date_note": "27 de abril de 2026",
+          "url": "https://arxiv.org/abs/2604.24223",
+          "type": "working paper/preprint com análise computacional",
+          "category": "artigo acadêmico",
+          "themes": [
+            "Sul Global"
+          ],
+          "summary": "",
+          "research_relevance": "dados brasileiros para demonstrar limites de políticas convencionais de moderação e a necessidade de adaptação ao contexto discursivo do Sul Global.",
+          "evidence_class": "evidência empírica de plataforma com interpretação das narrativas.",
+          "access": "aberto; revisão por pares não confirmada.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "ANPD prepara centro de inteligência artificial e amplia regulação de plataformas",
+          "author_or_institution": "entrevista com Lorena Giuberti Coutinho, diretora da ANPD",
+          "publication_date": "2026-09-09",
+          "publication_date_precision": "day",
+          "publication_date_note": "9 de setembro de 2026",
+          "url": "https://www1.folha.uol.com.br/cotidiano/2026/09/anpd-prepara-centro-de-inteligencia-artificial-e-mira-rolagem-infinita-diz-diretora.shtml",
+          "type": "entrevista sobre política regulatória em desenvolvimento",
+          "category": "notícia/entrevista",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC",
+            "Sul Global"
+          ],
+          "summary": "",
+          "research_relevance": "evidência discursiva da expansão da ANPD da proteção de dados para IA, design de plataformas e moderação.",
+          "evidence_class": "fonte primária sobre intenção institucional; o centro ainda precisa ser consolidado.",
+          "access": "restrito a assinantes.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-09-18",
+      "items": [
+        {
+          "title": "Beyond the Sandbox: A Critical Assessment of Regulatory Sandboxes for AI",
+          "author_or_institution": "Giovana Carneiro",
+          "publication_date": "2026-09-11",
+          "publication_date_precision": "day",
+          "publication_date_note": "11 de setembro de 2026",
+          "url": "https://regulatorystudies.columbian.gwu.edu/beyond-sandbox-critical-assessment-regulatory-sandboxes-ai",
+          "type": "análise acadêmica/institucional",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "IA e dados"
+          ],
+          "summary": "",
+          "research_relevance": "ajuda a avaliar criticamente o sandbox da ANPD e a evitar que experimentação regulatória seja tratada automaticamente como prova de efetividade.",
+          "evidence_class": "interpretação acadêmica; deve ser lida em conjunto com a metodologia oficial da ANPD.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Sanção do Regime Especial de Tributação para Serviços de Data Center — Redata",
+          "author_or_institution": "Ministério da Fazenda",
+          "publication_date": "2026-09-15",
+          "publication_date_precision": "day",
+          "url": "https://www.gov.br/fazenda/pt-br/assuntos/noticias/2026/setembro/regime-especial-de-tributacao-para-servicos-de-datacenter-e-sancionado",
+          "type": "atualização oficial",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "Sul Global",
+            "Mercosul/ALC"
+          ],
+          "summary": "Anúncio oficial da sanção do Redata.",
+          "research_relevance": "Material para avaliar capacidade de infraestrutura digital nacional e política industrial.",
+          "evidence_class": "anúncio oficial; impactos efetivos exigem verificação",
+          "access": "aberto",
+          "record_source": "Radar de 18/09; URL conferida no Ministério da Fazenda",
+          "publication_date_note": ""
+        },
+        {
+          "title": "Nuvem Brasileira e domínio nacional de tecnologias estratégicas",
+          "author_or_institution": "Helton Simões Gomes; entrevista com Esther Dweck (UOL)",
+          "publication_date": "2026-09-15",
+          "publication_date_precision": "day",
+          "url": "https://www.uol.com.br/tilt/colunas/helton-simoes-gomes/2026/09/15/nem-eua-china-ou-nuvembras-ministra-detalha-empresa-da-nuvem-brasileira.htm",
+          "type": "entrevista",
+          "category": "notícia/entrevista",
+          "themes": [
+            "Mercosul/ALC",
+            "Sul Global"
+          ],
+          "summary": "Entrevista sobre a proposta da Nuvem Brasileira e soberania tecnológica.",
+          "research_relevance": "Registra o discurso governamental sobre dependência tecnológica e armazenamento de dados.",
+          "evidence_class": "evidência discursiva da proposta, não resultado comprovado",
+          "access": "restrito a assinantes",
+          "record_source": "Radar de 18/09; URL conferida no UOL",
+          "publication_date_note": ""
+        },
+        {
+          "title": "Investigação sobre cumprimento das regras eleitorais por plataformas de IA",
+          "author_or_institution": "Renata Galf (Folha de S.Paulo); Procuradoria-Geral Eleitoral",
+          "publication_date": "2026-09-04",
+          "publication_date_precision": "day",
+          "url": "https://www1.folha.uol.com.br/poder/2026/09/procuradoria-investiga-atuacao-de-big-techs-e-pede-informacoes-ao-tse-sobre-reunioes-com-plataformas-de-ia.shtml",
+          "type": "notícia jornalística",
+          "category": "notícia/entrevista",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "Reportagem sobre procedimento da Procuradoria e pedidos de informação ao TSE.",
+          "research_relevance": "Estudo de caso da fiscalização eleitoral de sistemas de IA e plataformas.",
+          "evidence_class": "reportagem sobre apuração; não prova descumprimento",
+          "access": "acesso sujeito às regras do jornal",
+          "record_source": "Radar de 18/09; URL conferida na Folha",
+          "publication_date_note": ""
+        },
+        {
+          "title": "Redata: moderno por fora ou novo enclave exportador por dentro?",
+          "author_or_institution": "Luís Nassif (Jornal GGN)",
+          "publication_date": "2026-09-17",
+          "publication_date_precision": "day",
+          "url": "https://jornalggn.com.br/analise/redata-moderno-por-fora-ou-novo-enclave-exportador-por-dentro/",
+          "type": "análise jornalística",
+          "category": "notícia/entrevista",
+          "themes": [
+            "Sul Global",
+            "Mercosul/ALC"
+          ],
+          "summary": "Crítica ao modelo de incentivos fiscais para data centers.",
+          "research_relevance": "Contraponto sobre riscos de dependência e captura de valor na política de infraestrutura digital.",
+          "evidence_class": "interpretação jornalística",
+          "access": "aberto",
+          "record_source": "Radar de 18/09; URL conferida no Jornal GGN",
+          "publication_date_note": ""
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-09-25",
+      "items": [
+        {
+          "title": "CGI.br divulga 46 diretrizes para redes sociais, inteligência artificial e dados",
+          "author_or_institution": "Comitê Gestor da Internet no Brasil (CGI.br)",
+          "publication_date": "2026-09-18",
+          "publication_date_precision": "day",
+          "publication_date_note": "18 de setembro de 2026",
+          "url": "https://www.uol.com.br/tilt/noticias/redacao/2026/09/18/cgibr-propoe-freio-a-algoritmos-e-responsabilidade-de-plataformas.ghtm",
+          "type": "atualização institucional noticiada; documento de diretrizes regulatórias",
+          "category": "notícia/entrevista",
+          "themes": [
+            "IA e dados"
+          ],
+          "summary": "",
+          "research_relevance": "oferece material diretamente relacionado à formulação brasileira de regras para transparência algorítmica, auditoria, moderação, responsabilidade de plataformas, proteção infantil, aferição de idade e uso de dados sensíveis. É particularmente útil para demonstrar a tentativa de combinar LGPD, IA e governança de plataformas em uma agenda nacional integrada.",
+          "evidence_class": "a existência e o conteúdo geral das 46 diretrizes são evidência documental atribuída ao CGI.br; a notícia é fonte secundária e deve ser substituída pelo texto integral oficial quando ele estiver localizável.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Digital Government Outlook 2026: Brazil",
+          "author_or_institution": "Organização para a Cooperação e Desenvolvimento Econômico (OCDE)",
+          "publication_date": "2026-06-15",
+          "publication_date_precision": "day",
+          "publication_date_note": "15 de junho de 2026",
+          "url": "https://www.oecd.org/en/publications/digital-government-outlook-2026_d46c0555-en/brazil_019a138e-en.html",
+          "type": "nota-país de relatório institucional comparativo",
+          "category": "relatório/análise",
+          "themes": [
+            "Mercosul/ALC",
+            "Sul Global"
+          ],
+          "summary": "",
+          "research_relevance": "fornece evidência comparativa da capacidade estatal brasileira: nota 0,79 no Digital Government Index e 0,70 no OURdata Index, ambas acima das médias da OCDE. Ao mesmo tempo, identifica lacunas em transparência de IA e supervisão de sistemas usados em decisões públicas, permitindo equilibrar o argumento de liderança regional com limites institucionais concretos.",
+          "evidence_class": "evidência quantitativa e avaliação institucional da OCDE. A conclusão de que essa capacidade sustenta um papel de ponte regulatória é interpretação da pesquisa.",
+          "access": "aberto, com PDF disponível.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "The EU seeks a new strategy towards a multipolar Latin America and the Caribbean",
+          "author_or_institution": "Anna Ayuso, CIDOB",
+          "publication_date": "2026-02",
+          "publication_date_precision": "month",
+          "publication_date_note": "fevereiro de 2026",
+          "url": "https://www.cidob.org/en/publications/eu-seeks-new-strategy-towards-multipolar-latin-america-and-caribbean",
+          "type": "relatório/análise institucional",
+          "category": "relatório/análise",
+          "themes": [
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "conecta o acordo UE–Mercosul, a Aliança Digital UE–ALC, a difusão do GDPR e a competição tecnológica com Estados Unidos e China. O texto também identifica o Brasil como possível participante de cooperação triangular com outros atores do Sul Global, oferecendo uma formulação próxima à hipótese de mediação regulatória.",
+          "evidence_class": "análise especializada baseada em documentos e dados institucionais; a atribuição de função mediadora ao Brasil é interpretação geopolítica, não resultado comprovado.",
+          "access": "aberto, com PDF disponível.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Section 301 — Brazil’s Acts, Policies, and Practices Related to Digital Trade",
+          "author_or_institution": "Office of the United States Trade Representative (USTR)",
+          "publication_date": "2026-07-15",
+          "publication_date_precision": "day",
+          "publication_date_note": "15 de julho de 2026",
+          "url": "https://ustr.gov/trade-topics/enforcement/section-301-investigations/section-301-brazils-acts-policies-and-practices-related-digital-trade-and-electronic-payment",
+          "type": "processo oficial de investigação comercial, com avisos, comentários e transcrições de audiências",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "constitui fonte primária para analisar pressões externas sobre as políticas brasileiras de comércio digital, pagamentos eletrônicos e regulação tecnológica. Ajuda a situar a “ponte” brasileira não apenas entre UE e Mercosul, mas também diante do modelo norte-americano de livre comércio digital e das disputas por autonomia regulatória.",
+          "evidence_class": "evidência documental primária das alegações e medidas do governo dos Estados Unidos; não prova que as políticas brasileiras sejam discriminatórias ou indevidas.",
+          "access": "aberto; algumas transcrições são indicadas como sujeitas a correções.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Platform signatories publish latest reports under the Code of Conduct on Disinformation",
+          "author_or_institution": "Comissão Europeia, DG CONNECT",
+          "publication_date": "2026-09-24",
+          "publication_date_precision": "day",
+          "publication_date_note": "24 de setembro de 2026",
+          "url": "https://digital-strategy.ec.europa.eu/en/news/platform-signatories-publish-latest-reports-under-code-conduct-disinformation",
+          "type": "atualização oficial e relatórios semestrais de transparência",
+          "category": "relatório/análise",
+          "themes": [
+            "UE–Mercosul"
+          ],
+          "summary": "",
+          "research_relevance": "fornece um referencial europeu atualizado para comparar obrigações de prestação de contas de Google, Meta, Microsoft e TikTok, com dados sobre janeiro a junho de 2026. A integração do Código ao DSA e a auditoria independente oferecem dimensões concretas para comparar a prática europeia com os mecanismos brasileiros de transparência e moderação.",
+          "evidence_class": "evidência documental primária sobre o funcionamento do marco co-regulatório europeu. Qualquer influência sobre o Brasil ou o Mercosul deverá ser demonstrada por documentos brasileiros e regionais.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-10-02",
+      "items": [
+        {
+          "title": "Memorando de Entendimento entre a ANPD e a CNPD de Portugal",
+          "author_or_institution": "Agência Nacional de Proteção de Dados (Brasil) e Comissão Nacional de Proteção de Dados (Portugal)",
+          "publication_date": "2026-09-25",
+          "publication_date_precision": "day",
+          "publication_date_note": "circuito deliberativo encerrado em 25 de setembro de 2026",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-28-2026-ata.pdf/@@display-file/file",
+          "type": "ato oficial de cooperação internacional em proteção de dados",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "documenta a expansão da cooperação internacional da ANPD com uma autoridade submetida ao GDPR e cria um caso concreto para investigar circulação de práticas entre Brasil, espaço regulatório europeu e comunidade lusófona.",
+          "evidence_class": "evidência documental primária da aprovação do memorando; seu conteúdo operacional e eventual efeito de mediação ainda precisam ser verificados no instrumento integral e na implementação.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Anchoring South-South and Triangular Cooperation in the Global Dialogue on AI Governance",
+          "author_or_institution": "United Nations Office for South-South Cooperation (UNOSSC)",
+          "publication_date": "2026-09-30",
+          "publication_date_precision": "day",
+          "publication_date_note": "30 de setembro de 2026",
+          "url": "https://unsouthsouth.org/anchoring-south-south-and-triangular-cooperation-in-the-global-dialogue-on-ai-governance/",
+          "type": "iniciativa institucional de prospectiva e cooperação em governança de IA",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "IA e dados",
+            "Sul Global"
+          ],
+          "summary": "",
+          "research_relevance": "oferece um enquadramento do Sul Global para cooperação em infraestrutura digital confiável, capacidades, conhecimento e aplicações de IA adequadas ao contexto. Serve para avaliar se o Brasil pode conectar padrões europeus a mecanismos Sul–Sul e triangulares sem reduzir mediação a simples importação normativa.",
+          "evidence_class": "evidência institucional sobre a agenda e os caminhos de cooperação propostos; os cenários e recomendações são análise prospectiva, não resultados observados.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Acordo do MERCOSUL sobre o Reconhecimento Mútuo de Meios de Identificação e Autenticação Eletrônica — Decisão CMC nº 4/2026",
+          "author_or_institution": "Conselho do Mercado Comum / Grupo Agenda Digital do MERCOSUL",
+          "publication_date": "2026-06-30",
+          "publication_date_precision": "day",
+          "publication_date_note": "30 de junho de 2026",
+          "url": "https://sim.mercosur.int/public/normativas/5327",
+          "type": "decisão oficial regional",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "é evidência de integração digital concreta baseada em reconhecimento mútuo e interoperabilidade. Permite comparar a capacidade brasileira de transpor sua infraestrutura e seus padrões nacionais para uma solução regional comum.",
+          "evidence_class": "evidência documental primária da aprovação e do objeto do acordo; liderança brasileira e efeitos práticos sobre proteção de dados ainda são hipóteses a demonstrar.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Texto final do Acordo Interino de Comércio UE–MERCOSUL e do Acordo de Parceria",
+          "author_or_institution": "União Europeia e MERCOSUL; publicação pela Comissão Europeia",
+          "publication_date": "",
+          "publication_date_precision": "unknown",
+          "publication_date_note": "assinatura em 17 de janeiro de 2026; aplicação provisória do acordo interino desde 1º de maio de 2026",
+          "url": "https://policy.trade.ec.europa.eu/eu-trade-relationships-country-and-region/countries-and-regions/mercosur/eu-mercosur-agreement/text-agreement_en",
+          "type": "instrumentos jurídicos oficiais birregionais e repositório de textos finais",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC",
+            "UE–Mercosul"
+          ],
+          "summary": "",
+          "research_relevance": "fornece o corpus jurídico central para examinar inter-regionalismo, comércio digital, serviços, fluxos de dados e cooperação. Deve ser usado para testar, artigo por artigo, onde a posição brasileira conecta ou tensiona os modelos da UE e do MERCOSUL.",
+          "evidence_class": "evidência documental primária do conteúdo e do estado jurídico dos acordos; a atribuição de papel mediador ao Brasil é interpretação da pesquisa.",
+          "access": "aberto; a própria Comissão ressalva que somente o texto publicado no Jornal Oficial é juridicamente vinculante.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Operationalizing Regulations into Code: A Model to Enhance Governance and Compliance in LLM Selection for Software Engineering",
+          "author_or_institution": "Jonysberg Quintino, Hermano Moura e Filipe Calegário",
+          "publication_date": "2026-08-27",
+          "publication_date_precision": "day",
+          "publication_date_note": "27 de agosto de 2026",
+          "url": "https://arxiv.org/abs/2608.27703",
+          "type": "preprint acadêmico / pesquisa em Design Science",
+          "category": "artigo acadêmico",
+          "themes": [
+            "IA e dados"
+          ],
+          "summary": "",
+          "research_relevance": "operacionaliza conjuntamente GDPR, LGPD, EU AI Act, NIST AI RMF e ISO/IEC 42001 em critérios de seleção de modelos de linguagem. É útil como exemplo de tradução técnico-regulatória produzida por pesquisadores brasileiros e como contraponto à análise apenas legislativa.",
+          "evidence_class": "evidência acadêmica preliminar baseada em modelo e piloto com vinte cenários adversariais; ainda não constitui validação ampla nem prova de influência regulatória externa.",
+          "access": "aberto; sem confirmação de revisão por pares.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-10-09",
+      "items": [
+        {
+          "title": "Revisão do processo regulatório da ANPD — Circuito Deliberativo nº 29/2026",
+          "author_or_institution": "Agência Nacional de Proteção de Dados (ANPD)",
+          "publication_date": "2026-10-05",
+          "publication_date_precision": "day",
+          "publication_date_note": "5 de outubro de 2026",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/deliberacoes-do-conselho-diretor/circuitos-deliberativos-ano-2026/cd-29-2026-ata.pdf/@@display-file/file",
+          "type": "ata oficial de deliberação regulatória",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "documenta a revisão das regras que estruturam a produção normativa da ANPD. É útil para analisar a consolidação institucional da Agência como reguladora e a capacidade brasileira de transformar referências externas em normas domésticas por procedimentos próprios.",
+          "evidence_class": "evidência documental primária da aprovação da minuta; o conteúdo definitivo e seus efeitos dependem da resolução e da implementação subsequente.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Data Colonisation and AI Governance in South Africa: Data Protection, Algorithmic Power, and the Struggle for Digital Sovereignty",
+          "author_or_institution": "Takudzwa Musekiwa e Kimon Kieslich",
+          "publication_date": "2026-10-03",
+          "publication_date_precision": "day",
+          "publication_date_note": "3 de outubro de 2026",
+          "url": "https://arxiv.org/abs/2610.04485",
+          "type": "preprint acadêmico",
+          "category": "artigo acadêmico",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Sul Global"
+          ],
+          "summary": "",
+          "research_relevance": "oferece um contraponto do Sul Global à redução da governança de IA à privacidade individual. A análise relaciona proteção de dados, infraestrutura, dependência tecnológica, biometria, poder algorítmico e soberania, dimensões úteis para testar os limites da função brasileira de ponte regulatória.",
+          "evidence_class": "interpretação acadêmica apoiada em análise jurídico-institucional; ainda sem confirmação de revisão por pares.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "The Rise of AI Authorities? A Closer Look at Latin America’s Institutional Responses and External Influences",
+          "author_or_institution": "Rocco Saverino, Pablo Trigo Kramcsák e Barbara da Rosa Lazarotto",
+          "publication_date": "2026-03-19",
+          "publication_date_precision": "day",
+          "publication_date_note": "19 de março de 2026",
+          "url": "https://bolognalawreview.unibo.it/article/view/21439",
+          "type": "artigo acadêmico, University of Bologna Law Review, v. 10, n. 2",
+          "category": "artigo acadêmico",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "examina diretamente como Brasil e Chile recebem, adaptam e operacionalizam modelos europeus de supervisão de IA. Fornece suporte conceitual para tratar a ANPD como espaço de tradução institucional, sem presumir reprodução automática do AI Act.",
+          "evidence_class": "interpretação acadêmica comparativa; a página registra publicação on-line em 2026, embora a referência do volume indique 2025.",
+          "access": "aberto, licença CC BY 4.0.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Evolving Approaches to Cross-Border Data Flows: Latin American and African Perspectives",
+          "author_or_institution": "María Vásquez Callo-Müller e Franziska Sucker",
+          "publication_date": "2025-12-27",
+          "publication_date_precision": "day",
+          "publication_date_note": "publicado on-line em 27 de dezembro de 2025; edição de junho de 2026",
+          "url": "https://doi.org/10.1093/idpl/ipaf037",
+          "type": "artigo acadêmico, International Data Privacy Law, v. 16, n. 2",
+          "category": "artigo acadêmico",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "compara Mercosul, Aliança do Pacífico e AfCFTA e demonstra que o acordo de comércio eletrônico do Mercosul combina circulação de dados, proteção adequada e mecanismos de accountability. É uma base central para avaliar a mediação brasileira entre GDPR, comércio digital e soberania regulatória do Sul Global.",
+          "evidence_class": "análise jurídica comparativa revisada por pares; a aplicação da categoria de ponte ao Brasil é interpretação da pesquisa.",
+          "access": "aberto, licença CC BY-NC-ND.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Ganar Derechos: Lineamientos para la formulación de políticas públicas basadas en derechos humanos — segunda edição",
+          "author_or_institution": "Instituto de Políticas Públicas em Direitos Humanos do MERCOSUL (IPPDH)",
+          "publication_date": "2026-08",
+          "publication_date_precision": "month",
+          "publication_date_note": "agosto de 2026",
+          "url": "https://ippdh.mercosur.int/wp-content/uploads/2026/08/Ganar_Derechos_IPPDH_2026.pdf",
+          "type": "relatório/guia institucional regional",
+          "category": "relatório/análise",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "atualiza o marco regional de políticas baseadas em direitos e registra a Declaração de Princípios de Direitos Humanos em IA do MERCOSUL, o Plano Brasileiro de IA e ações de capacitação do IPPDH. Permite conectar proteção de dados e IA a não discriminação, participação e dignidade em chave regional.",
+          "evidence_class": "evidência institucional sobre iniciativas e referências do bloco, combinada a orientação normativa dos autores; não demonstra por si só liderança brasileira.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-10-16",
+      "items": [
+        {
+          "title": "Consulta pública sobre o Regulamento de Dosimetria e Aplicação de Sanções",
+          "author_or_institution": "Agência Nacional de Proteção de Dados (ANPD)",
+          "publication_date": "2026-10-15",
+          "publication_date_precision": "day",
+          "publication_date_note": "15 de outubro de 2026",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-consulta-publica-dosimetria-e-sancoes",
+          "type": "consulta pública e minuta de regulamento oficial",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "documenta a integração das competências da ANPD sob a LGPD, o ECA Digital e os decretos que regulamentam o Marco Civil. A minuta amplia o regime sancionador para temas como aferição etária, proteção de crianças e prevenção de ataques contra mulheres, oferecendo evidência concreta da formação de uma autoridade transversal para dados e plataformas.",
+          "evidence_class": "evidência documental primária de uma proposta em consulta; o texto ainda pode mudar após a participação pública e não comprova, por si só, influência regional.",
+          "access": "aberto; contribuições até 30 de novembro de 2026.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "MERCOSUL/CT nº 2 — Ata nº 06/26 da CXXXI Reunião Ordinária sobre assuntos aduaneiros",
+          "author_or_institution": "Comitê Técnico nº 2 “Assuntos Aduaneiros e Facilitação do Comércio” do MERCOSUL",
+          "publication_date": "2026-09-03",
+          "publication_date_precision": "day",
+          "publication_date_note": "1º a 3 de setembro de 2026",
+          "url": "https://calendario.mercosur.int/simfiles/docreuniones/114325_CT2_2026_ACTA06_ES_CXXXI.pdf",
+          "type": "ata oficial regional",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "registra que Argentina, Brasil e Uruguai compartilharam experiências e demonstraram o uso de IA em seus sistemas; a Aduana brasileira informou aplicação de IA para agilizar certificações e monitorar mais de mil empresas. É evidência de circulação horizontal de práticas tecnológicas dentro do bloco e permite investigar se a experiência brasileira se converte em aprendizagem regional.",
+          "evidence_class": "evidência documental primária da troca e da demonstração técnica; liderança brasileira, efetividade e eventual difusão normativa são hipóteses a testar.",
+          "access": "aberto; PDF digitalizado.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "When decentralization is not enough: Federated Learning and the institutional, infrastructural, and regulatory conditions for AI governance in Brazil",
+          "author_or_institution": "Thallita G. L. Lima e Wesley L. Passos",
+          "publication_date": "2026-04",
+          "publication_date_precision": "month",
+          "publication_date_note": "abril de 2026",
+          "url": "https://doi.org/10.1016/j.clsr.2026.106277",
+          "type": "artigo acadêmico, *Computer Law & Security Review*, v. 60, artigo 106277",
+          "category": "artigo acadêmico",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "avalia aprendizagem federada à luz da EBIA, da LGPD e do PL 2.338/2023 e propõe três critérios — auditabilidade, governança participativa e capacidade computacional equitativa. É um contraponto central à tese de ponte: convergência jurídica não elimina dependência de nuvem, software e infraestrutura nem garante capacidade de fiscalização.",
+          "evidence_class": "interpretação acadêmica interdisciplinar apoiada em análise jurídico-institucional e técnica; não mede causalmente influência internacional ou difusão regional.",
+          "access": "resumo aberto; **texto integral restrito**, com solicitação possível aos autores.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Data Privacy Brasil participa do primeiro Diálogo Global da ONU sobre Governança de IA",
+          "author_or_institution": "Jaqueline Pigatto, Louise Karczeski e Luize Ribeiro; Data Privacy Brasil",
+          "publication_date": "2026-07-02",
+          "publication_date_precision": "day",
+          "publication_date_note": "2 de julho de 2026",
+          "url": "https://www.dataprivacybr.org/en/data-privacy-brasil-participates-in-the-first-united-nations-global-dialogue-on-ai-governance/",
+          "type": "posicionamento institucional de sociedade civil para fórum multilateral",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados"
+          ],
+          "summary": "",
+          "research_relevance": "registra prioridades levadas por uma organização brasileira e pela Global South Alliance: sustentabilidade da infraestrutura de IA, justiça de dados, direitos humanos, participação e evidências de danos concretos. O texto ancora parte da proposta em Constituição, LAI e LGPD, exemplificando tradução de experiência jurídica brasileira para uma agenda multilateral do Sul Global.",
+          "evidence_class": "evidência documental primária do posicionamento e da participação institucional; não prova acolhimento das propostas pela ONU nem liderança estatal brasileira.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Bancada digital no Congresso pretende reverter parte da regulação das big techs",
+          "author_or_institution": "Patrícia Campos Mello, *Folha de S.Paulo*",
+          "publication_date": "2026-10-13",
+          "publication_date_precision": "day",
+          "publication_date_note": "13 de outubro de 2026",
+          "url": "https://www1.folha.uol.com.br/poder/2026/10/bancada-digital-no-congresso-ampliada-na-eleicao-pretende-reverter-boa-parte-da-regulacao-das-big-techs.shtml",
+          "type": "reportagem com entrevistas a parlamentares eleitos e interlocutores políticos",
+          "category": "notícia/entrevista",
+          "themes": [
+            "IA e dados"
+          ],
+          "summary": "",
+          "research_relevance": "oferece evidência contemporânea da contestação doméstica ao modelo europeu de regulação por risco, à centralidade da ANPD e aos projetos de IA e mercados digitais. É importante para tratar o Brasil como ponte contingente e politicamente disputada, não como trajetória linear de europeização.",
+          "evidence_class": "fonte secundária com valor documental pelas declarações atribuídas a atores identificados; intenções políticas não equivalem a mudanças legislativas ou institucionais realizadas.",
+          "access": "**restrito a assinantes**.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-10-23",
+      "items": [
+        {
+          "title": "Statement 1/2026 of the EDPB on smart glasses",
+          "author_or_institution": "European Data Protection Board (EDPB)",
+          "publication_date": "2026-10-13",
+          "publication_date_precision": "day",
+          "publication_date_note": "13 de outubro de 2026",
+          "url": "https://www.edpb.europa.eu/documents/statement/statement-of-the-edpb-on-smart-glasses_en",
+          "type": "declaração oficial e orientação preliminar",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "GDPR/LGPD"
+          ],
+          "summary": "",
+          "research_relevance": "oferece um parâmetro europeu recente para responsabilidade compartilhada, transparência e proteção de terceiros diante de dispositivos que combinam câmeras, microfones, conexão à internet e processamento de dados. É útil para comparar como GDPR e LGPD respondem a tecnologias cuja coleta ocorre de maneira discreta e afeta crianças, trabalhadores e pessoas em espaços públicos.",
+          "evidence_class": "evidência documental primária da posição preliminar do EDPB; eventual recepção pela ANPD ou pelo Mercosul deve ser demonstrada separadamente.",
+          "access": "aberto, com PDF.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Digital Dialogues",
+          "author_or_institution": "Comissão Europeia, DG CONNECT",
+          "publication_date": "2026-10-09",
+          "publication_date_precision": "day",
+          "publication_date_note": "9 de outubro de 2026",
+          "url": "https://digital-strategy.ec.europa.eu/en/policies/digital-dialogues",
+          "type": "página oficial de política de cooperação digital",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "UE–Mercosul",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "define os diálogos digitais como intercâmbios técnicos destinados a alinhar cooperação regulatória, tecnologias emergentes e padrões. A página situa o Brasil simultaneamente como parceiro bilateral anual da UE e ator relevante nas relações com o Mercosul, permitindo demonstrar a sobreposição entre canais bilateral, regional e birregional.",
+          "evidence_class": "evidência documental primária da arquitetura e do enquadramento oficial da UE; a caracterização do Brasil como ponte regulatória é interpretação da pesquisa.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "IBCI Policy Report 01/2026 — Regulation of Digital Platforms in Latin America: Challenges and Perspectives",
+          "author_or_institution": "Instituto Brasileiro de Concorrência e Inovação (IBCI)",
+          "publication_date": "2026-02-02",
+          "publication_date_precision": "day",
+          "publication_date_note": "2 de fevereiro de 2026",
+          "url": "https://doi.org/10.2139/ssrn.6232438",
+          "type": "relatório institucional de política pública",
+          "category": "relatório/análise",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "sistematiza propostas e debates sobre regulação de plataformas no Brasil e na América Latina, com atenção às implicações concorrenciais, institucionais e estratégicas. Ajuda a conectar proteção de dados, mercados digitais e desenho das autoridades responsáveis pela implementação.",
+          "evidence_class": "análise institucional baseada em debates regulatórios e contribuições de especialistas; recomendações e projeções são interpretações, não resultados observados.",
+          "access": "página e resumo abertos; **texto integral pode exigir solicitação ou cadastro**.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Online Data Processing Under GATS Section 2.C.n",
+          "author_or_institution": "Marlon Montalvo Espinosa",
+          "publication_date": "2026-06-01",
+          "publication_date_precision": "day",
+          "publication_date_note": "1º de junho de 2026; disponibilizado em 23 de junho de 2026",
+          "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=6963367",
+          "type": "working paper jurídico",
+          "category": "artigo acadêmico",
+          "themes": [
+            "GDPR/LGPD",
+            "Sul Global"
+          ],
+          "summary": "",
+          "research_relevance": "examina tensões entre compromissos brasileiros no GATS, regras de transferências internacionais da LGPD, Marco Civil e a investigação Section 301 dos Estados Unidos. É especialmente útil para mostrar que a mediação brasileira ocorre entre proteção europeizada, abertura comercial e preservação do espaço regulatório nacional.",
+          "evidence_class": "interpretação jurídica independente de tratados e normas; não constitui decisão da OMC nem conclusão oficial sobre incompatibilidade das regras brasileiras.",
+          "access": "resumo aberto; download disponibilizado pelo SSRN.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Understanding the BRICS Countries, Their Digital Cooperation, and Their Emerging Data Protection Architectures",
+          "author_or_institution": "Luca Belli",
+          "publication_date": "2025-11-14",
+          "publication_date_precision": "day",
+          "publication_date_note": "14 de novembro de 2025; edição do livro em 2026",
+          "url": "https://doi.org/10.1093/9780198974468.003.0001",
+          "type": "capítulo acadêmico de livro, Oxford University Press",
+          "category": "artigo acadêmico",
+          "themes": [
+            "GDPR/LGPD"
+          ],
+          "summary": "",
+          "research_relevance": "compara arquiteturas de proteção de dados dos BRICS e identifica tendências de coordenação, convergência e interoperabilidade jurídica. Permite testar se o Brasil traduz apenas padrões europeus ou também contribui para uma agenda alternativa de governança de dados construída no Sul Global.",
+          "evidence_class": "interpretação acadêmica comparativa apoiada em análise jurídica e institucional; o potencial de uma posição comum dos BRICS é prospectivo.",
+          "access": "resumo aberto; **texto integral restrito** pela Oxford Academic.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-10-30",
+      "items": [
+        {
+          "title": "Acuerdos comerciales y gobernanza de datos en la economía digital: el caso del MERCOSUR",
+          "author_or_institution": "Gabriela Szlak, Celia Lerman, Luciano Gutman, Alejandro E. Segarra e Valeria Milanes; Asociación por los Derechos Civiles (ADC)",
+          "publication_date": "2026-10-27",
+          "publication_date_precision": "day",
+          "publication_date_note": "27 de outubro de 2026",
+          "url": "https://adc.org.ar/wp-content/uploads/2026/10/ADC_Acuerdos_Gobernanza_Datos.pdf",
+          "type": "relatório institucional de pesquisa",
+          "category": "relatório/análise",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "compara a arquitetura de comércio eletrônico do MERCOSUL, seus acordos com UE e Singapura e instrumentos de transferência internacional — adequação, cláusulas-padrão e regras corporativas vinculantes. É uma fonte diretamente alinhada à hipótese de que o Brasil pode articular proteção de dados, comércio digital e cooperação regional, mas também evidencia assimetrias de capacidade entre os membros.",
+          "evidence_class": "análise institucional baseada em tratados e marcos regulatórios; a identificação do Brasil como mediador é interpretação da pesquisa, não conclusão demonstrada pelo relatório.",
+          "access": "aberto, PDF em espanhol; há também versão em inglês.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Índice Latinoamericano de Inteligencia Artificial (ILIA) 2026",
+          "author_or_institution": "Comissão Econômica para a América Latina e o Caribe (CEPAL) e Centro Nacional de Inteligência Artificial do Chile (CENIA)",
+          "publication_date": "2026-10-20",
+          "publication_date_precision": "day",
+          "publication_date_note": "20 de outubro de 2026",
+          "url": "https://www.cepal.org/es/publicaciones/90413-indice-latinoamericano-inteligencia-artificial-ilia-2026",
+          "type": "relatório regional comparativo, documento de projeto LC/TS.2026/97",
+          "category": "relatório/análise",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "reúne dados quantitativos e qualitativos de 20 países em 126 subindicadores sobre infraestrutura, dados, talento, adoção e governança. A posição de Brasil, Chile e Uruguai entre os pioneiros permite testar comparativamente se a capacidade brasileira de mediação regulatória se apoia em recursos institucionais e tecnológicos, e não apenas em convergência normativa.",
+          "evidence_class": "evidência quantitativa e qualitativa comparativa acompanhada de interpretação institucional; os indicadores não demonstram causalmente difusão brasileira no MERCOSUL.",
+          "access": "aberto, 276 páginas.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "3º Relatório Parcial de Monitoramento do Sandbox Regulatório em IA e Proteção de Dados",
+          "author_or_institution": "Agência Nacional de Proteção de Dados (ANPD) e CIAAM/USP",
+          "publication_date": "2026-10-16",
+          "publication_date_precision": "day",
+          "publication_date_note": "16 de outubro de 2026",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-3o-relatorio-parcial-de-monitoramento-do-sandbox-regulatorio-em-ia",
+          "type": "relatório oficial de monitoramento regulatório",
+          "category": "relatório/análise",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "registra testes concretos em soluções financeiras, de mobilidade e saúde, incluindo fluxos de localização, apoio à decisão clínica, detecção de fraude e explicabilidade de decisões automatizadas. Mostra a passagem de metodologia declarada para verificação de controles e produção de evidências, útil para caracterizar a ANPD como tradutora operacional de princípios de governança de IA e proteção de dados.",
+          "evidence_class": "evidência documental primária de experimentação supervisionada; o relatório declara que os testes não atestam conformidade e não prova circulação regional do modelo.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "2nd EU–LAC High-Level Policy Dialogue on Data Governance",
+          "author_or_institution": "União Europeia e parceiros da América Latina e Caribe",
+          "publication_date": "2026-09-30",
+          "publication_date_precision": "day",
+          "publication_date_note": "30 de setembro de 2026; comunicação oficial em 5 de outubro de 2026",
+          "url": "https://www.eeas.europa.eu/eeas/data-protection-european-union-and-latin-america-and-caribbean-strengthen-cooperation-madrid-safer_en",
+          "type": "atualização oficial sobre diálogo birregional de políticas",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC",
+            "UE–Mercosul"
+          ],
+          "summary": "",
+          "research_relevance": "documenta cooperação de mais de cem representantes de 22 países latino-americanos e caribenhos, oito Estados-membros da UE e instituições europeias sobre proteção de dados, transferências internacionais, IA confiável e segurança jurídica. Oferece o nível birregional necessário para situar a relação Brasil–UE dentro de uma arquitetura UE–ALC mais ampla e investigar se o Brasil conecta canais bilateral, Mercosul e regional.",
+          "evidence_class": "evidência documental primária da agenda, participantes e enquadramento oficial; influência brasileira específica e resultados regulatórios precisam ser demonstrados por documentos adicionais.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Why is the Global South optimistic about Artificial Intelligence?",
+          "author_or_institution": "Danish; South Centre",
+          "publication_date": "2026-10-05",
+          "publication_date_precision": "day",
+          "publication_date_note": "5 de outubro de 2026",
+          "url": "https://www.southcentre.int/policy-brief-163-5-october-2026/",
+          "type": "Policy Brief nº 163",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "Sul Global"
+          ],
+          "summary": "",
+          "research_relevance": "analisa declarações estatais na semana de alto nível da ONU de 22 a 28 de setembro e identifica prioridades do Sul Global: acesso equitativo, partilha de benefícios, financiamento e construção de capacidades. Serve como contraponto a agendas centradas apenas em risco existencial e ajuda a avaliar se a atuação brasileira traduz essas demandas em fóruns europeus e regionais.",
+          "evidence_class": "interpretação institucional apoiada em análise documental de declarações; não constitui posição homogênea de todos os países do Sul Global.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-11-06",
+      "items": [
+        {
+          "title": "4º, 5º e 6º Relatórios Parciais de Monitoramento do Sandbox Regulatório em IA e Proteção de Dados",
+          "author_or_institution": "Agência Nacional de Proteção de Dados (ANPD) e CIAAM/USP",
+          "publication_date": "2026-11-03",
+          "publication_date_precision": "day",
+          "publication_date_note": "3 de novembro de 2026",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-os-tres-ultimos-relatorios-parciais-de-monitoramento-do-sandbox-em-ia-e-protecao-de-dados",
+          "type": "conjunto de relatórios oficiais de monitoramento regulatório",
+          "category": "relatório/análise",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "documenta a evolução da experimentação para retestes de anonimização de localização, governança de dados sensíveis, rastreabilidade de fontes e explicabilidade de bloqueios antifraude. O workshop com autoridades da Espanha, Canadá, Angola, Argentina, Eslovênia e Equador fornece evidência concreta de circulação internacional da metodologia brasileira.",
+          "evidence_class": "evidência documental primária dos testes e da cooperação; a afirmação de que o Brasil se consolida como ponte regulatória exige demonstrar recepção ou adoção posterior pelas autoridades participantes.",
+          "access": "aberto, com três relatórios vinculados.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "From the UN to Brazil: Perspectives on Data Governance in the Local-Global Landscape",
+          "author_or_institution": "Data Privacy Brasil",
+          "publication_date": "2026-11-05",
+          "publication_date_precision": "day",
+          "publication_date_note": "5 de novembro de 2026",
+          "url": "https://dpgconference.com.br/en/from-the-un-to-brazil-perspectives-on-data-governance-in-the-local-global-landscape/",
+          "type": "análise institucional baseada na participação no Grupo de Trabalho da CSTD/ONU",
+          "category": "relatório/análise",
+          "themes": [
+            "GDPR/LGPD",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "relaciona o debate da ONU sobre governança de dados para o desenvolvimento à agenda brasileira e discute interoperabilidade técnica, jurídica e institucional, fluxos transfronteiriços, direitos humanos e participação multissetorial. Ajuda a observar como uma organização brasileira traduz a agenda global para o contexto doméstico e leva perspectivas locais ao plano multilateral.",
+          "evidence_class": "interpretação institucional informada por participação direta como observadora; não constitui posição oficial do Estado brasileiro nem texto final da CSTD.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Décima Conferência Ministerial sobre a Sociedade da Informação e a Transformação Digital — adoção prevista da Agenda Digital eLAC2028",
+          "author_or_institution": "CEPAL e Ministério da Ciência, Tecnologia e Inovação do Brasil",
+          "publication_date": "2026-11-04",
+          "publication_date_precision": "day",
+          "publication_date_note": "4 de novembro de 2026",
+          "url": "https://www.cepal.org/es/noticias/decima-conferencia-ministerial-la-sociedad-la-informacion-la-transformacion-digital-se",
+          "type": "atualização oficial sobre processo regional de governança digital",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "registra que o Brasil sediará a conferência encarregada de definir prioridades regionais e adotar a eLAC2028, com sessões sobre soberania digital, dados, governo digital, direitos e governança de IA. Oferece um caso futuro observável de possível liderança e mediação brasileira na construção de uma agenda latino-americana.",
+          "evidence_class": "evidência documental primária da convocação, agenda e papel de anfitrião; resultados, liderança substantiva e influência sobre o texto final ainda são prospectivos.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Minería de textos y datos: habilitador clave para la inteligencia artificial al servicio del desarrollo en América Latina y el Caribe",
+          "author_or_institution": "CEPAL, Observatório de Desenvolvimento Digital",
+          "publication_date": "2026-11-03",
+          "publication_date_precision": "day",
+          "publication_date_note": "3 de novembro de 2026",
+          "url": "https://www.cepal.org/es/publicaciones/90473-mineria-textos-datos-habilitador-clave-la-inteligencia-artificial-al-servicio",
+          "type": "boletim institucional de pesquisa, LC/TS.2026/83",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC",
+            "Sul Global"
+          ],
+          "summary": "",
+          "research_relevance": "examina a mineração de textos e dados na cadeia de valor da IA, compara avanços regulatórios internacionais e identifica incertezas jurídicas que limitam a criação de capacidades regionais. É útil para avaliar como o Brasil pode mediar entre proteção de direitos, inovação e autonomia tecnológica latino-americana.",
+          "evidence_class": "análise institucional comparativa; a aplicação ao papel mediador brasileiro é interpretação da pesquisa.",
+          "access": "aberto, PDF de 23 páginas.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Digital Rulebook — mandato do Conselho da UE sobre simplificação de proteção de dados, privacidade e notificação de incidentes",
+          "author_or_institution": "Conselho da União Europeia",
+          "publication_date": "2026-10-21",
+          "publication_date_precision": "day",
+          "publication_date_note": "21 de outubro de 2026; texto do mandato acrescentado em 22 de outubro e página revisada em 28 de outubro",
+          "url": "https://www.consilium.europa.eu/pt/press/press-releases/2026/10/21/digital-rulebook-council-agrees-position-to-simplify-data-protection-privacy-and-cyber-reporting-rules/",
+          "type": "posição oficial de negociação legislativa",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "UE–Mercosul"
+          ],
+          "summary": "",
+          "research_relevance": "registra propostas de alteração do GDPR sobre pseudonimização, pesquisa científica, dados sensíveis usados em IA, notificações de incidentes e categorias de alto risco. É relevante porque o padrão europeu que influenciou a LGPD não é estático; mudanças no referencial podem afetar adequação, interoperabilidade e futuras aproximações regulatórias com Brasil e Mercosul.",
+          "evidence_class": "evidência documental primária da posição do Conselho, ainda sujeita a negociação com o Parlamento Europeu; seus efeitos sobre o Brasil são inferência prospectiva.",
+          "access": "aberto, com mandato legislativo vinculado.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-11-13",
+      "items": [
+        {
+          "title": "Relatório final do 1º Sandbox Regulatório de IA e Manual do Sandbox; anúncio da segunda edição",
+          "author_or_institution": "Agência Nacional de Proteção de Dados (ANPD), CIAAM/USP e, para a segunda edição, PNUD",
+          "publication_date": "2026-11-05",
+          "publication_date_precision": "day",
+          "publication_date_note": "5 de novembro de 2026; página modificada em 9 de novembro",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-conclui-1a-edicao-de-sandbox-de-ia-e-anuncia-2a-edicao-voltada-a-jogos-digitais-para-criancas-e-adolescentes",
+          "type": "relatório final e manual oficiais; anúncio de nova edição",
+          "category": "relatório/análise",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "consolida resultados empíricos sobre supervisão humana, pseudonimização, explicabilidade, privacidade por padrão, geolocalização e auditabilidade em saúde, finanças e mobilidade. O manual transforma a experiência em método reutilizável, enquanto a segunda edição aplicará regulação responsiva a jogos digitais e proteção infantojuvenil.",
+          "evidence_class": "evidência documental primária dos testes e das orientações metodológicas; a possibilidade de difusão do modelo a outros países ou órgãos é interpretação a ser verificada.",
+          "access": "aberto, com relatório e manual vinculados.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Ata nº 1/2026 da Comissão de Proteção de Dados do MERCOSUL",
+          "author_or_institution": "Comissão de Proteção de Dados (CPDS), vinculada ao Grupo Agenda Digital do MERCOSUL",
+          "publication_date": "2026-09-22",
+          "publication_date_precision": "day",
+          "publication_date_note": "reunião em 22 de setembro de 2026; documentação tornada pública posteriormente",
+          "url": "https://calendario.mercosur.int/public/reuniones/doc/11896",
+          "type": "ata oficial regional e sistematização",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "GDPR/LGPD",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "comprova atividade institucional específica da CPDS e registra a existência de um Projeto de Recomendação sobre Proteção de Dados Pessoais no ambiente MERCOSUL. É material central para acompanhar a passagem de intercâmbio informal para eventual coordenação normativa regional.",
+          "evidence_class": "evidência documental primária da reunião e da existência da proposta; o Anexo III permanece reservado, de modo que não é possível avaliar seu conteúdo, influência brasileira ou proximidade com GDPR/LGPD.",
+          "access": "ata e sistematização abertas; **projeto de recomendação em acesso reservado**.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Primeira reunião do Comitê de Comércio do Acordo Interino de Comércio MERCOSUL–União Europeia",
+          "author_or_institution": "MERCOSUL e União Europeia",
+          "publication_date": "2026-11-10",
+          "publication_date_precision": "day",
+          "publication_date_note": "reuniões em 9 e 10 de novembro de 2026; publicação em 10 de novembro",
+          "url": "https://www.mercosur.int/primera-reunion-del-comite-de-comercio-del-acuerdo-interino-de-comercio-entre-el-mercosur-y-la-union-europea",
+          "type": "atualização oficial sobre implementação inter-regional",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC",
+            "UE–Mercosul"
+          ],
+          "summary": "",
+          "research_relevance": "documenta a instalação do mecanismo técnico encarregado de acompanhar o acordo, com participação de Brasil, Argentina, Paraguai, Uruguai e Comissão Europeia. Fornece o espaço institucional no qual temas de serviços, comércio digital, cooperação e implementação regulatória podem ser acompanhados ao longo do tempo.",
+          "evidence_class": "evidência documental primária da instalação e do funcionamento do Comitê; a publicação não demonstra que proteção de dados ou governança digital tenham sido discutidas nesta reunião específica.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Contribution by Brazil — Data Governance for Development: From Asymmetry to Equitable Stewardship",
+          "author_or_institution": "Governo do Brasil; Comissão da ONU sobre Ciência e Tecnologia para o Desenvolvimento (CSTD/UNCTAD)",
+          "publication_date": "2026-08-03",
+          "publication_date_precision": "day",
+          "publication_date_note": "3 de agosto de 2026; retomado no Painel Intersessional de 6 a 10 de novembro",
+          "url": "https://unctad.org/meeting/commission-science-and-technology-development-2026-2027-inter-sessional-panel",
+          "type": "contribuição oficial nacional para processo multilateral",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC",
+            "Sul Global"
+          ],
+          "summary": "",
+          "research_relevance": "oferece fonte primária para identificar como o Brasil formula governança de dados, assimetrias e stewardship equitativo em fórum global. Permite comparar o discurso brasileiro com práticas domésticas da LGPD/ANPD e avaliar se o país conecta interesses do Sul Global a debates internacionais.",
+          "evidence_class": "evidência documental primária do posicionamento estatal; influência sobre o relatório final da CSTD ou sobre outros países precisa ser demonstrada separadamente.",
+          "access": "aberto na página do painel, em inglês.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Análise das capacidades técnicas no Brasil para a adoção de Blockchain em processos de rastreabilidade e facilitação do comércio em cadeias agroalimentares",
+          "author_or_institution": "CEPAL",
+          "publication_date": "2026-11-02",
+          "publication_date_precision": "day",
+          "publication_date_note": "2 de novembro de 2026",
+          "url": "https://www.cepal.org/pt-br/publicacoes/90468-analise-capacidades-tecnicas-brasil-adocao-blockchain-processos-rastreabilidade",
+          "type": "relatório institucional, Série Comércio Internacional, LC/TS.2026/82",
+          "category": "relatório/análise",
+          "themes": [
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "avalia conjuntamente governo digital, assinaturas eletrônicas, proteção de dados, interoperabilidade, padronização e certificação em uma aplicação ligada ao comércio internacional. Ajuda a mostrar como capacidade regulatória e infraestrutura digital sustentam — ou limitam — o papel brasileiro de ponte entre padrões globais e cadeias regionais.",
+          "evidence_class": "análise institucional baseada em revisão normativa, entrevistas e experiências internacionais; projeções sobre competitividade e liderança brasileira são recomendações, não resultados comprovados.",
+          "access": "aberto, PDF de 72 páginas.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-11-20",
+      "items": [
+        {
+          "title": "Padrões Ibero-Americanos sobre o Uso de Dados Pessoais em Sistemas de Inteligência Artificial",
+          "author_or_institution": "Rede Ibero-Americana de Proteção de Dados (RIPD), sob presidência da ANPD no biênio 2025–2027; elaboração apoiada pela União Europeia e FIAP no âmbito da Aliança Digital UE–ALC",
+          "publication_date": "2026-11-18",
+          "publication_date_precision": "day",
+          "publication_date_note": "18 de novembro de 2026",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/rede-ibero-americana-de-protecao-de-dados-presidida-pela-anpd-aprova-padroes-para-uso-de-ia",
+          "type": "padrões institucionais regionais de orientação regulatória",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC",
+            "UE–Mercosul"
+          ],
+          "summary": "",
+          "research_relevance": "fornece evidência direta de coordenação transnacional sobre decisões automatizadas, IA generativa e agêntica, biometria, neurodados, transparência, explicabilidade e avaliações de impacto. É especialmente útil para testar a hipótese de mediação brasileira: a ANPD preside a rede, participa da formulação e atua em uma iniciativa financiada pela UE que busca harmonização ibero-americana.",
+          "evidence_class": "evidência documental primária da aprovação e do conteúdo orientador; a atribuição de liderança causal ao Brasil e a recepção efetiva dos padrões pelo MERCOSUL exigem evidências posteriores.",
+          "access": "aberto; documento em espanhol vinculado à página oficial.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "EDPB supports use of other models of contractual clauses for onward transfers of personal data",
+          "author_or_institution": "European Data Protection Board (EDPB)",
+          "publication_date": "2026-11-13",
+          "publication_date_precision": "day",
+          "publication_date_note": "13 de novembro de 2026",
+          "url": "https://www.edpb.europa.eu/news/edpb-supports-use-other-models-contractual-clauses-onward-transfers-personal-data_en",
+          "type": "atualização oficial sobre orientação europeia para transferências internacionais de dados",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados"
+          ],
+          "summary": "",
+          "research_relevance": "atualiza o padrão europeu aplicável a transferências subsequentes e mostra que a arquitetura do GDPR continua em evolução após a adequação Brasil–UE. Serve para avaliar como instrumentos contratuais europeus podem influenciar a regulamentação brasileira e futuras soluções de interoperabilidade com países do MERCOSUL.",
+          "evidence_class": "evidência documental primária da posição do EDPB; qualquer efeito sobre LGPD, ANPD ou MERCOSUL é inferência prospectiva até que haja incorporação ou referência expressa.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Futures of Brazil: Signals of Transformation 2026",
+          "author_or_institution": "Programa das Nações Unidas para o Desenvolvimento (PNUD/UNDP Brasil)",
+          "publication_date": "2026-11",
+          "publication_date_precision": "month",
+          "publication_date_note": "novembro de 2026",
+          "url": "https://www.undp.org/sites/g/files/zskgke326/files/2026-11/report_spotlight-2026-eng.pdf",
+          "type": "relatório institucional de prospectiva",
+          "category": "relatório/análise",
+          "themes": [
+            "Mercosul/ALC",
+            "Sul Global"
+          ],
+          "summary": "",
+          "research_relevance": "identifica infraestrutura tecnológica, infraestrutura de dados e capacidade institucional como bases de uma trajetória digital própria e alerta que, sem coordenação, o futuro digital brasileiro será moldado por regras externas. Oferece vocabulário e diagnóstico para discutir mediação regulatória como capacidade material e política, e não apenas convergência jurídica.",
+          "evidence_class": "análise prospectiva institucional apoiada em sinais e cenários; não demonstra empiricamente influência brasileira sobre terceiros.",
+          "access": "aberto, PDF em inglês.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "From algorithmic efficiency to democratic legitimacy: rethinking AI governance in the Global South",
+          "author_or_institution": "Aleixandre Brian Duche-Pérez, Marco Tulio Falconí Picardo, Emmanuel Neptalí Augusto Chávez Urquizo e Cintya Yadira Vera-Revilla",
+          "publication_date": "2026-08-26",
+          "publication_date_precision": "day",
+          "publication_date_note": "26 de agosto de 2026",
+          "url": "https://doi.org/10.3389/fpos.2026.1875291",
+          "type": "artigo acadêmico de análise conceitual, *Frontiers in Political Science*",
+          "category": "artigo acadêmico",
+          "themes": [
+            "IA e dados",
+            "Sul Global"
+          ],
+          "summary": "",
+          "research_relevance": "propõe avaliar IA pública por transparência, participação, inclusão, accountability, contestabilidade, corrigibilidade e justiça social. Ajuda a construir critérios para verificar se o Brasil adapta padrões europeus às desigualdades e dependências do Sul Global, em vez de apenas reproduzi-los.",
+          "evidence_class": "interpretação acadêmica normativa com revisão por pares; o próprio artigo esclarece que não realiza avaliação empírica de países ou sistemas específicos.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Atividade do Grupo Agenda Digital do Mercosul",
+          "author_or_institution": "Grupo Agenda Digital do Mercosul",
+          "publication_date": "",
+          "publication_date_precision": "unknown",
+          "publication_date_note": "Registro observado pelo radar em 19 de novembro de 2026; data de publicação documental não confirmada.",
+          "url": "https://calendario.mercosur.int/",
+          "type": "atualização de agenda institucional regional",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "Mercosul/ALC"
+          ],
+          "summary": "Registro de atividade do grupo na agenda institucional regional; sem ata ou recomendação pública identificada na edição.",
+          "research_relevance": "Permite acompanhar a continuidade das reuniões sobre dados, IA e serviços digitais, sem inferir decisões ainda não publicadas.",
+          "evidence_class": "registro de agenda; sem documento substantivo localizado",
+          "access": "calendário aberto; link para entrada específica não preservado",
+          "record_source": "Radar de 20/11; URL geral preservada no histórico",
+          "verification_note": "Link para o calendário geral: a entrada específica de 19/11 não pôde ser confirmada."
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-11-27",
+      "items": [
+        {
+          "title": "Posicionamento conjunto da GOSRN contra abuso sexual infantil e imagens íntimas geradas por IA",
+          "author_or_institution": "Agência Nacional de Proteção de Dados (ANPD) e outros 11 membros da Global Online Safety Regulators Network (GOSRN)",
+          "publication_date": "2026-11-25",
+          "publication_date_precision": "day",
+          "publication_date_note": "25 de novembro de 2026; divulgação pela ANPD em 26 de novembro",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-e-reguladores-de-outros-11-paises-firmam-compromisso-contra-abuso-sexual-infantil-e-imagens-intimas-geradas-por-ia",
+          "type": "declaração regulatória multilateral e atualização oficial",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "documenta a participação brasileira em uma coalizão regulatória que combina segurança online, IA generativa, proteção infantojuvenil e responsabilização de plataformas. A eleição da ANPD para a vice-presidência da rede em 2027 oferece evidência institucional particularmente relevante para o argumento do Brasil como mediador e formulador, e não apenas receptor de padrões.",
+          "evidence_class": "evidência documental primária da declaração, da participação e da eleição; influência efetiva sobre normas de outros países dependerá de implementação e resultados posteriores.",
+          "access": "aberto; declaração em inglês vinculada à página oficial.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Decisão do Conselho Diretor da ANPD no recurso do Discord",
+          "author_or_institution": "Conselho Diretor da Agência Nacional de Proteção de Dados",
+          "publication_date": "2026-11-18",
+          "publication_date_precision": "day",
+          "publication_date_note": "decisão em 18 de novembro de 2026; publicação em 19 de novembro",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/conselho-diretor-da-anpd-rejeita-recurso-do-discord-e-mantem-interrupcao-das-transmissoes-ao-vivo-no-brasil",
+          "type": "decisão administrativa oficial em processo de fiscalização",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "mostra a aplicação concreta do ECA Digital pela ANPD, com medida preventiva, provisória e reversível dirigida a uma funcionalidade específica. Os requisitos de aferição de idade, controles preventivos, métricas de eficácia e governança constituem material central para a vertente de moderação de conteúdo e proteção infantojuvenil.",
+          "evidence_class": "evidência documental primária da decisão e de seus fundamentos; a caracterização como modelo brasileiro exportável é interpretação que exige comparação internacional.",
+          "access": "aberto, com voto e processo vinculados.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Ata nº 04/2026 da XL Reunião Ordinária do Grupo Agenda Digital do MERCOSUL",
+          "author_or_institution": "Grupo Agenda Digital do MERCOSUL",
+          "publication_date": "2026-08-11",
+          "publication_date_precision": "day",
+          "publication_date_note": "reunião em 11 de agosto de 2026; documento localizado e incorporado em novembro",
+          "url": "https://calendario.mercosur.int/simfiles/docreuniones/114510_GAD_2026_ACTA04_ES.pdf",
+          "type": "ata oficial regional",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "registra participação de Argentina, Brasil, Paraguai e Uruguai e a prioridade de passar de recomendações para implementação e casos de uso. É especialmente importante porque documenta comentários pendentes apresentados pela ANPD brasileira ao rascunho da Comissão de Proteção de Dados, evidência direta de intervenção brasileira na formulação regional.",
+          "evidence_class": "evidência documental primária da agenda e dos comentários da ANPD; o conteúdo dos comentários e seu impacto na versão final ainda precisam ser recuperados e comparados.",
+          "access": "aberto, PDF em espanhol.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Fórum Brasil–Europa: Governança de Dados, Regulação e Normas de Inteligência Artificial",
+          "author_or_institution": "Inmetro, MCTI, MRE, Casa Civil, ANPD, Anvisa, CNI e representantes europeus de normalização, metrologia e políticas digitais",
+          "publication_date": "2026-11-12",
+          "publication_date_precision": "day",
+          "publication_date_note": "11 e 12 de novembro de 2026; página oficial publicada em 9 de novembro e atualizada em 11 de novembro",
+          "url": "https://www.gov.br/inmetro/pt-br/centrais-de-conteudo/eventos/forum_brasil_europa",
+          "type": "programa oficial de diálogo regulatório e cooperação técnica",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "documenta um canal Brasil–Europa voltado à passagem da regulação para normas técnicas, avaliação, validação, certificação e infraestrutura da qualidade em IA. O roteiro de cooperação previsto permite ampliar o inter-regionalismo para além de tratados e adequação de dados, incorporando implementação técnica.",
+          "evidence_class": "evidência documental primária da agenda, participantes e objetivos; sem relatório final público, não comprova resultados ou compromissos efetivamente assumidos.",
+          "access": "aberto.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        },
+        {
+          "title": "Understanding regulatory compliance with LGPD: Empirical evidence from Brazilian organizations",
+          "author_or_institution": "Jéssyka Vilela, Mariana Maia Peixoto e Diogo Ewerton Santos",
+          "publication_date": "2026-06",
+          "publication_date_precision": "month",
+          "publication_date_note": "junho de 2026",
+          "url": "https://doi.org/10.1016/j.infsof.2026.108090",
+          "type": "artigo acadêmico empírico, *Information and Software Technology*, volume 194, artigo 108090",
+          "category": "artigo acadêmico",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "combina levantamento nacional com 152 participantes e nove entrevistas para medir implementação da LGPD. O contraste entre elevada percepção de prioridade e baixo grau de conformidade integral ajuda a distinguir difusão formal do GDPR/LGPD de capacidade organizacional efetiva, limite fundamental para a hipótese de ponte regulatória.",
+          "evidence_class": "evidência empírica e interpretação acadêmica; os resultados refletem a amostra e não autorizam generalização automática para todas as organizações brasileiras.",
+          "access": "resumo aberto; **texto integral pode exigir acesso institucional**. Materiais de pesquisa estão depositados no Zenodo.",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
+        }
+      ]
+    },
     {
       "edition_date": "2026-12-04",
       "items": [
         {
-          "title": "Declaração de São Paulo e Agenda Digital eLAC2028",
-          "author_or_institution": "Países da América Latina e do Caribe; CEPAL; Governo do Brasil",
+          "title": "Declaração de São Paulo e Agenda Digital e de Inteligência Artificial eLAC2028",
+          "author_or_institution": "países da América Latina e do Caribe; CEPAL; Governo do Brasil",
           "publication_date": "2026-12-02",
           "publication_date_precision": "day",
+          "publication_date_note": "2 de dezembro de 2026 (atualização da página em 3 de dezembro)",
           "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/paises-da-america-latina-e-do-caribe-aprovam-declaracao-de-sao-paulo-e-nova-agenda-digital-e-de-inteligencia-artificial-para-a-regiao/",
-          "type": "documento oficial",
-          "themes": ["Mercosul/ALC", "IA e dados", "Sul Global"],
-          "summary": "Declaração e agenda regional sobre cooperação digital, IA, dados e infraestrutura; o Brasil assume a coordenação para 2027–2028.",
-          "research_relevance": "Permite acompanhar se a coordenação brasileira se traduz em implementação e circulação regional de padrões.",
-          "evidence_class": "documental primária",
-          "access": "aberto"
+          "type": "documento político intergovernamental e agenda regional",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "atualização substantiva do anúncio da Conferência já catalogado: registra a adoção efetiva da Declaração e da eLAC2028, o compromisso com infraestrutura pública digital interoperável, padrões comuns e reconhecimento mútuo de identidades e serviços, e a assunção pelo Brasil da presidência e coordenação regional em 2027–2028. É evidência particularmente forte para testar a hipótese de mediação brasileira por meio de atos e resultados durante o mandato.",
+          "evidence_class": "evidência documental primária dos compromissos e da atribuição formal de coordenação ao Brasil. A conclusão de que o país se tornou ponte regulatória depende da implementação e dos efeitos observáveis.",
+          "access": "aberto",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
         },
         {
           "title": "De conectar a transformar: apropiación de valor en la era de la inteligencia artificial",
-          "author_or_institution": "CEPAL",
+          "author_or_institution": "Comissão Econômica para a América Latina e o Caribe (CEPAL)",
           "publication_date": "2026-12-01",
           "publication_date_precision": "day",
+          "publication_date_note": "1º de dezembro de 2026",
           "url": "https://statistics.cepal.org/portal/cepalstat/publications.html?indicator_id=5327&lang=es",
-          "type": "relatório institucional",
-          "themes": ["IA e dados", "Sul Global"],
-          "summary": "Documento de posição sobre capacidades produtivas regionais e apropriação de valor na era da IA.",
-          "research_relevance": "Ajuda a avaliar autonomia produtiva e os limites da importação de padrões europeus.",
-          "evidence_class": "análise institucional",
-          "access": "aberto"
+          "type": "documento de posição/relatório institucional apresentado à 10ª Conferência Ministerial eLAC",
+          "category": "relatório/análise",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "oferece o marco analítico oficial da conferência sediada pelo Brasil: a região deve passar da conectividade e adoção tecnológica à criação e retenção de capacidades e valor na cadeia de IA. Permite avaliar se a coordenação brasileira combina interoperabilidade externa com autonomia produtiva do Sul Global.",
+          "evidence_class": "análise institucional baseada em evidências e consulta regional, não prova de que os objetivos tenham sido alcançados.",
+          "access": "aberto",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
         },
         {
-          "title": "Dia da Aliança Digital UE–ALC: posição brasileira sobre interoperabilidade",
-          "author_or_institution": "Ministério da Gestão e da Inovação em Serviços Públicos",
+          "title": "Dia da Aliança Digital UE–ALC: posição brasileira sobre soluções digitais interoperáveis",
+          "author_or_institution": "Ministério da Gestão e da Inovação em Serviços Públicos (MGI), no âmbito da Aliança Digital UE–ALC",
           "publication_date": "2026-11-30",
           "publication_date_precision": "day",
+          "publication_date_note": "30 de novembro de 2026",
           "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/novembro/mgi-defende-parceria-tecnologica-entre-america-latina-caribe-e-uniao-europeia-com-foco-no-cidadao",
-          "type": "atualização oficial",
-          "themes": ["UE–Mercosul", "Mercosul/ALC"],
-          "summary": "Posição brasileira sobre reconhecimento mútuo de serviços digitais e cooperação UE–ALC, com menção aos instrumentos do Mercosul.",
-          "research_relevance": "Documenta a articulação proposta entre iniciativas inter-regionais e integração digital no Mercosul.",
-          "evidence_class": "documental primária",
-          "access": "aberto"
+          "type": "atualização oficial de cooperação inter-regional",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC",
+            "UE–Mercosul"
+          ],
+          "summary": "",
+          "research_relevance": "documenta a defesa brasileira de reconhecimento mútuo de soluções digitais, cooperação triangular em cibersegurança e integração de computação de alto desempenho UE–ALC; também conecta explicitamente essa agenda aos avanços de identidades e assinaturas digitais no Mercosul. É fonte direta para o mecanismo de ponte entre escala birregional e integração sub-regional.",
+          "evidence_class": "evidência documental primária do posicionamento governamental e dos projetos citados. A influência brasileira sobre seus resultados é uma interpretação a demonstrar.",
+          "access": "aberto",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
         },
         {
-          "title": "Agenda Regulatória da ANPD — atualização de dezembro",
-          "author_or_institution": "Agência Nacional de Proteção de Dados",
+          "title": "Agenda Regulatória da ANPD — atualização de 1º de dezembro de 2026",
+          "author_or_institution": "Agência Nacional de Proteção de Dados (ANPD)",
           "publication_date": "2026-12-01",
           "publication_date_precision": "day",
+          "publication_date_note": "1º de dezembro de 2026",
           "url": "https://www.gov.br/anpd/pt-br/assuntos/regulacao/agenda-regulatoria-1",
-          "type": "atualização oficial",
-          "themes": ["GDPR/LGPD", "IA e dados"],
-          "summary": "Página institucional sobre entregas regulatórias e preparação da agenda 2027–2028.",
-          "research_relevance": "Oferece evidência da capacidade institucional doméstica para adaptar e difundir regras.",
-          "evidence_class": "documental primária",
-          "access": "aberto"
+          "type": "atualização oficial de instrumento regulatório",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "consolida a conclusão do Guia Transparência e Proteção de Dados Pessoais (LAI/LGPD), a incorporação das novas competências ligadas ao Marco Civil da Internet e os subsídios para a Agenda 2027–2028. Serve para demonstrar como a autoridade brasileira combina proteção de dados, transparência e regulação de plataformas em uma arquitetura própria, condição institucional da mediação externa.",
+          "evidence_class": "evidência documental primária de planejamento e entregas regulatórias. Sua exportabilidade ao Mercosul ou equivalência com modelos europeus continua sendo hipótese comparativa.",
+          "access": "aberto",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
         },
         {
           "title": "Latin America Makes Progress in Data Governance for Ethical and Inclusive Artificial Intelligence",
           "author_or_institution": "UNESCO",
           "publication_date": "2026-11",
           "publication_date_precision": "month",
+          "publication_date_note": "novembro de 2026",
           "url": "https://www.unesco.org/en/articles/latin-america-makes-progress-data-governance-ethical-and-inclusive-artificial-intelligence",
-          "type": "atualização institucional",
-          "themes": ["IA e dados", "Sul Global", "Mercosul/ALC"],
-          "summary": "Iniciativa regional para governança de dados e capacitação em IA ética.",
-          "research_relevance": "Ajuda a comparar instrumentos regionais com os padrões europeus e a avaliar capacidades locais.",
-          "evidence_class": "evidência institucional e interpretação",
-          "access": "aberto"
+          "type": "atualização institucional sobre toolkit e capacitação regional",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "Mercosul/ALC"
+          ],
+          "summary": "",
+          "research_relevance": "situa proteção, acesso, compartilhamento e custódia de dados como base da IA responsável e liga o toolkit à Hoja de Ruta para uma IA Ética na América Latina e Caribe 2026–2027. Fornece um contraponto do Sul Global ao binômio GDPR/AI Act e parâmetros para avaliar se o Brasil traduz padrões universais em capacidades regionais.",
+          "evidence_class": "evidência institucional sobre instrumentos e atividades de capacitação, acompanhada de interpretação normativa da UNESCO; não mede, por si só, impacto ou implementação nacional.",
+          "access": "aberto",
+          "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
         }
       ]
     }
