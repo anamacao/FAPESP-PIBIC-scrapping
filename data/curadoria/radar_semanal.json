@@ -1,0 +1,77 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-04",
+  "description": "Seleção editorial do Radar de governança digital; não integra data/news.csv e não é contagem dos scrapers.",
+  "editions": [
+    {
+      "edition_date": "2026-12-04",
+      "items": [
+        {
+          "title": "Declaração de São Paulo e Agenda Digital eLAC2028",
+          "author_or_institution": "Países da América Latina e do Caribe; CEPAL; Governo do Brasil",
+          "publication_date": "2026-12-02",
+          "publication_date_precision": "day",
+          "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/12/paises-da-america-latina-e-do-caribe-aprovam-declaracao-de-sao-paulo-e-nova-agenda-digital-e-de-inteligencia-artificial-para-a-regiao/",
+          "type": "documento oficial",
+          "themes": ["Mercosul/ALC", "IA e dados", "Sul Global"],
+          "summary": "Declaração e agenda regional sobre cooperação digital, IA, dados e infraestrutura; o Brasil assume a coordenação para 2027–2028.",
+          "research_relevance": "Permite acompanhar se a coordenação brasileira se traduz em implementação e circulação regional de padrões.",
+          "evidence_class": "documental primária",
+          "access": "aberto"
+        },
+        {
+          "title": "De conectar a transformar: apropiación de valor en la era de la inteligencia artificial",
+          "author_or_institution": "CEPAL",
+          "publication_date": "2026-12-01",
+          "publication_date_precision": "day",
+          "url": "https://statistics.cepal.org/portal/cepalstat/publications.html?indicator_id=5327&lang=es",
+          "type": "relatório institucional",
+          "themes": ["IA e dados", "Sul Global"],
+          "summary": "Documento de posição sobre capacidades produtivas regionais e apropriação de valor na era da IA.",
+          "research_relevance": "Ajuda a avaliar autonomia produtiva e os limites da importação de padrões europeus.",
+          "evidence_class": "análise institucional",
+          "access": "aberto"
+        },
+        {
+          "title": "Dia da Aliança Digital UE–ALC: posição brasileira sobre interoperabilidade",
+          "author_or_institution": "Ministério da Gestão e da Inovação em Serviços Públicos",
+          "publication_date": "2026-11-30",
+          "publication_date_precision": "day",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/novembro/mgi-defende-parceria-tecnologica-entre-america-latina-caribe-e-uniao-europeia-com-foco-no-cidadao",
+          "type": "atualização oficial",
+          "themes": ["UE–Mercosul", "Mercosul/ALC"],
+          "summary": "Posição brasileira sobre reconhecimento mútuo de serviços digitais e cooperação UE–ALC, com menção aos instrumentos do Mercosul.",
+          "research_relevance": "Documenta a articulação proposta entre iniciativas inter-regionais e integração digital no Mercosul.",
+          "evidence_class": "documental primária",
+          "access": "aberto"
+        },
+        {
+          "title": "Agenda Regulatória da ANPD — atualização de dezembro",
+          "author_or_institution": "Agência Nacional de Proteção de Dados",
+          "publication_date": "2026-12-01",
+          "publication_date_precision": "day",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/regulacao/agenda-regulatoria-1",
+          "type": "atualização oficial",
+          "themes": ["GDPR/LGPD", "IA e dados"],
+          "summary": "Página institucional sobre entregas regulatórias e preparação da agenda 2027–2028.",
+          "research_relevance": "Oferece evidência da capacidade institucional doméstica para adaptar e difundir regras.",
+          "evidence_class": "documental primária",
+          "access": "aberto"
+        },
+        {
+          "title": "Latin America Makes Progress in Data Governance for Ethical and Inclusive Artificial Intelligence",
+          "author_or_institution": "UNESCO",
+          "publication_date": "2026-11",
+          "publication_date_precision": "month",
+          "url": "https://www.unesco.org/en/articles/latin-america-makes-progress-data-governance-ethical-and-inclusive-artificial-intelligence",
+          "type": "atualização institucional",
+          "themes": ["IA e dados", "Sul Global", "Mercosul/ALC"],
+          "summary": "Iniciativa regional para governança de dados e capacitação em IA ética.",
+          "research_relevance": "Ajuda a comparar instrumentos regionais com os padrões europeus e a avaliar capacidades locais.",
+          "evidence_class": "evidência institucional e interpretação",
+          "access": "aberto"
+        }
+      ]
+    }
+  ]
+}
