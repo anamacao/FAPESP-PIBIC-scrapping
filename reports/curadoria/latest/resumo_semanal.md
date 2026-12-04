@@ -1,39 +1,39 @@
 # Curadoria FAPESP — resumo automático
 
-Janela: 2026-11-21 a 2026-11-27 (America/Sao_Paulo).
+Janela: 2026-11-28 a 2026-12-04 (America/Sao_Paulo).
 Escopo textual: title. Regras lexicais editáveis; sem API de IA.
 
 ## Base e cobertura
 
-- scrapers: 825 registros; 31 publicações datadas na janela; 8 candidatas lexicais na janela.
+- scrapers: 849 registros; 24 publicações datadas na janela; 7 candidatas lexicais na janela.
 
 ## Até cinco publicações para leitura
 
 Ordem: termos (até 5 pontos), eixos (2 por eixo, até 6), seleção prévia no catálogo (3) e diversidade de eixos (2 por eixo ainda não coberto). A pontuação orienta a leitura.
 
-1. CGI.br, dig.ia e Abrint pedem Internet aberta e separada de telecom
-   - Publicação: 2026-11-25 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/cgi-br-dig-ia-e-abrint-pedem-internet-aberta-e-separada-de-telecom/
-   - Critério: Termos identificados: Inteligência artificial, Internet. Eixos: IA e proteção de dados.
-
-2. Webinário aborda aplicações e desafios da inteligência artificial na saúde
-   - Publicação: 2026-11-27 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/webinario-aborda-aplicacoes-e-desafios-da-inteligencia-artificial-na-saude/
+1. Apenas 10% das prefeituras oferecem diretrizes sobre uso da IA aos servidores
+   - Publicação: 2026-12-03 · NIC.br
+   - Fonte: https://www.nic.br/noticia/na-midia/apenas-10-das-prefeituras-oferecem-diretrizes-sobre-uso-da-ia-aos-servidores/
    - Critério: Termos identificados: Inteligência artificial. Eixos: IA e proteção de dados.
 
-3. Ministra Esther Dweck destaca papel de dados e IA na consolidação de um governo digital proativo e próximo das pessoas
-   - Publicação: 2026-11-24 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/ministra-esther-dweck-destaca-papel-de-dados-e-ia-na-consolidacao-de-um-governo-digital-proativo-e-proximo-das-pessoas/
+2. Ministério da Saúde debate estratégias para fortalecer a proteção de dados pessoais no SUS
+   - Publicação: 2026-12-02 · NIC.br
+   - Fonte: https://www.nic.br/noticia/na-midia/ministerio-da-saude-debate-estrategias-para-fortalecer-a-protecao-de-dados-pessoais-no-sus/
+   - Critério: Termos identificados: Proteção de dados. Eixos: GDPR/LGPD e proteção de dados.
+
+3. Professores brasileiros usam mais IA do que a média da OCDE
+   - Publicação: 2026-11-30 · NIC.br
+   - Fonte: https://www.nic.br/noticia/na-midia/professores-brasileiros-usam-mais-ia-que-a-media-da-ocde-mas-formacao-e-infraestrutura-ainda-pesam/
    - Critério: Termos identificados: Inteligência artificial. Eixos: IA e proteção de dados.
 
-4. CGI.br critica planos que bloqueiam Internet, mas mantêm alguns apps
-   - Publicação: 2026-11-27 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/cgi-br-critica-planos-que-bloqueiam-internet-mas-mantem-alguns-apps/
-   - Critério: Termos identificados: Internet. Eixos: revisão temática necessária.
+4. Da telemedicina à IA: como a tecnologia está mudando a relação com a saúde
+   - Publicação: 2026-11-30 · NIC.br
+   - Fonte: https://www.nic.br/noticia/na-midia/da-telemedicina-a-ia-como-a-tecnologia-esta-mudando-a-relacao-com-a-saude/
+   - Critério: Termos identificados: Inteligência artificial. Eixos: IA e proteção de dados.
 
-5. Governo corre por lei de cibersegurança após ataques e esbarra na baixa adesão de controles
-   - Publicação: 2026-11-26 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/governo-corre-por-lei-de-ciberseguranca-apos-ataques-e-esbarra-na-baixa-adesao-de-controles/
+5. Quase um terço da população paulista alcança melhores condições de acesso à Internet, aponta Seade
+   - Publicação: 2026-12-03 · NIC.br
+   - Fonte: https://www.nic.br/noticia/na-midia/quase-um-terco-da-populacao-paulista-alcanca-melhores-condicoes-de-acesso-a-internet-aponta-seade/
    - Critério: Termos identificados: Internet. Eixos: revisão temática necessária.
 
 

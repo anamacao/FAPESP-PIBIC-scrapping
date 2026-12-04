@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-11-27T20:19:20.266127+00:00",
+  "generated_at": "2026-12-04T13:25:29.113617+00:00",
   "quality": {
-    "input_records": 825,
-    "valid": 825,
-    "unique": 825,
+    "input_records": 849,
+    "valid": 849,
+    "unique": 849,
     "duplicates": 0
   },
   "sources": [
@@ -33,7 +33,7 @@
       "notebook": "workflow semanal: mercociudades",
       "source_id": "mercociudades",
       "status": "ok",
-      "records": 51,
+      "records": 50,
       "pages_ok": 0,
       "pages_requested": 0,
       "method": "",
@@ -44,7 +44,7 @@
       "notebook": "workflow semanal: senado_federal",
       "source_id": "senado_federal",
       "status": "ok",
-      "records": 4,
+      "records": 9,
       "pages_ok": 0,
       "pages_requested": 0,
       "method": "",
