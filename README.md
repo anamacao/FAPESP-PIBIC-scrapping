@@ -10,6 +10,10 @@ Execute o novo Colab e autorize o Drive quando solicitado. O modo `completo` per
 
 ## Código do agente da curadoria semanal
 
+### Colab do radar editorial
+
+[`Curadoria/Radar_semanal_FAPESP.ipynb`](Curadoria/Radar_semanal_FAPESP.ipynb) mostra as cinco fontes selecionadas pelo radar semanal por edição, tema e tipo, com gráficos interativos, links e exportação CSV. Ao abrir no Colab e executar todas as células, ele consulta [`data/curadoria/radar_semanal.json`](data/curadoria/radar_semanal.json), que preserva as edições anteriores; quando a consulta falha, usa sua cópia inicial e avisa que o histórico pode estar desatualizado. A primeira edição registrada é de 04/12/2026. A seleção editorial não compõe as contagens de `data/news.csv`; a data da edição e a data da publicação são campos separados. As próximas edições devem ser adicionadas ao JSON pela rotina do radar após a curadoria.
+
 [`scripts/curadoria_agent.py`](scripts/curadoria_agent.py) transforma o histórico semanal em tabelas, gráficos PNG, resumo e um painel HTML com oito gráficos interativos. Os filtros cobrem período, fonte, eixo, palavra-chave e busca. A análise inclui frequência de termos, evolução mensal, comparação de janelas e coocorrência por contagem ou Jaccard.
 
     python -m pip install -r requirements-analytics.txt
