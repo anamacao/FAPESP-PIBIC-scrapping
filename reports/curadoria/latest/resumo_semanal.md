@@ -5,7 +5,7 @@ Escopo textual: title. Regras lexicais editáveis; sem API de IA.
 
 ## Base e cobertura
 
-- scrapers: 849 registros; 24 publicações datadas na janela; 7 candidatas lexicais na janela.
+- scrapers: 859 registros; 34 publicações datadas na janela; 9 candidatas lexicais na janela.
 
 ## Até cinco publicações para leitura
 
@@ -31,9 +31,9 @@ Ordem: termos (até 5 pontos), eixos (2 por eixo, até 6), seleção prévia no 
    - Fonte: https://www.nic.br/noticia/na-midia/da-telemedicina-a-ia-como-a-tecnologia-esta-mudando-a-relacao-com-a-saude/
    - Critério: Termos identificados: Inteligência artificial. Eixos: IA e proteção de dados.
 
-5. Quase um terço da população paulista alcança melhores condições de acesso à Internet, aponta Seade
-   - Publicação: 2026-12-03 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/quase-um-terco-da-populacao-paulista-alcanca-melhores-condicoes-de-acesso-a-internet-aponta-seade/
+5. Expansão da infraestrutura de data centers e bloqueios na Internet estão entre os destaques da 16ª Semana de Infraestrutura da Internet no Brasil
+   - Publicação: 2026-12-04 · NIC.br
+   - Fonte: https://www.nic.br/noticia/releases/expansao-da-infraestrutura-de-i-data-centers-i-e-bloqueios-na-internet-estao-entre-os-destaques-da-16-semana-de-infraestrutura-da-internet-no-brasil/
    - Critério: Termos identificados: Internet. Eixos: revisão temática necessária.
 
 
