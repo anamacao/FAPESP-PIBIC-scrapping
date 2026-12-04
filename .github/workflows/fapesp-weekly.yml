@@ -39,6 +39,7 @@ on:
       - ".github/verified-data/**"
       # Recolete quando a síntese semanal for publicada antes do cron atrasado.
       - "reports/weekly_news_*.csv"
+      - "reports/weekly_news_*.svg"
 
 permissions:
   contents: write
