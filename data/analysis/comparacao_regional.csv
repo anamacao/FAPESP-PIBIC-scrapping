@@ -1,10 +1,10 @@
 região,tema,títulos,total,% dos títulos,amostra pequena
-Mercosul,Proteção de dados,18,840,2.1,False
-Mercosul,IA e algoritmos,172,840,20.5,False
-Mercosul,Plataformas e moderação,54,840,6.4,False
-Mercosul,Internet e infraestrutura,117,840,13.9,False
-Mercosul,Mercosul e integração,4,840,0.5,False
-Mercosul,Infância e verificação de idade,49,840,5.8,False
+Mercosul,Proteção de dados,18,864,2.1,False
+Mercosul,IA e algoritmos,172,864,19.9,False
+Mercosul,Plataformas e moderação,56,864,6.5,False
+Mercosul,Internet e infraestrutura,119,864,13.8,False
+Mercosul,Mercosul e integração,4,864,0.5,False
+Mercosul,Infância e verificação de idade,49,864,5.7,False
 UE,Proteção de dados,7,21,33.3,False
 UE,IA e algoritmos,1,21,4.8,False
 UE,Plataformas e moderação,1,21,4.8,False

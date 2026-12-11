@@ -1,39 +1,24 @@
 # Curadoria FAPESP — resumo automático
 
-Janela: 2026-11-28 a 2026-12-04 (America/Sao_Paulo).
+Janela: 2026-12-05 a 2026-12-11 (America/Sao_Paulo).
 Escopo textual: title. Regras lexicais editáveis; sem API de IA.
 
 ## Base e cobertura
 
-- scrapers: 861 registros; 36 publicações datadas na janela; 9 candidatas lexicais na janela.
+- scrapers: 885 registros; 24 publicações datadas na janela; 2 candidatas lexicais na janela.
 
 ## Até cinco publicações para leitura
 
 Ordem: termos (até 5 pontos), eixos (2 por eixo, até 6), seleção prévia no catálogo (3) e diversidade de eixos (2 por eixo ainda não coberto). A pontuação orienta a leitura.
 
-1. Apenas 10% das prefeituras oferecem diretrizes sobre uso da IA aos servidores
-   - Publicação: 2026-12-03 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/apenas-10-das-prefeituras-oferecem-diretrizes-sobre-uso-da-ia-aos-servidores/
-   - Critério: Termos identificados: Inteligência artificial. Eixos: IA e proteção de dados.
+1. Comitê Gestor da Internet no Brasil: regular redes sociais é "urgente"
+   - Publicação: 2026-12-07 · NIC.br
+   - Fonte: https://www.nic.br/noticia/na-midia/comite-gestor-da-internet-no-brasil-regular-redes-sociais-e-urgente/
+   - Critério: Termos identificados: Plataformas, Internet. Eixos: revisão temática necessária.
 
-2. Ministério da Saúde debate estratégias para fortalecer a proteção de dados pessoais no SUS
-   - Publicação: 2026-12-02 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/ministerio-da-saude-debate-estrategias-para-fortalecer-a-protecao-de-dados-pessoais-no-sus/
-   - Critério: Termos identificados: Proteção de dados. Eixos: GDPR/LGPD e proteção de dados.
-
-3. Professores brasileiros usam mais IA do que a média da OCDE
-   - Publicação: 2026-11-30 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/professores-brasileiros-usam-mais-ia-que-a-media-da-ocde-mas-formacao-e-infraestrutura-ainda-pesam/
-   - Critério: Termos identificados: Inteligência artificial. Eixos: IA e proteção de dados.
-
-4. Da telemedicina à IA: como a tecnologia está mudando a relação com a saúde
-   - Publicação: 2026-11-30 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/da-telemedicina-a-ia-como-a-tecnologia-esta-mudando-a-relacao-com-a-saude/
-   - Critério: Termos identificados: Inteligência artificial. Eixos: IA e proteção de dados.
-
-5. Expansão da infraestrutura de data centers e bloqueios na Internet estão entre os destaques da 16ª Semana de Infraestrutura da Internet no Brasil
-   - Publicação: 2026-12-04 · NIC.br
-   - Fonte: https://www.nic.br/noticia/releases/expansao-da-infraestrutura-de-i-data-centers-i-e-bloqueios-na-internet-estao-entre-os-destaques-da-16-semana-de-infraestrutura-da-internet-no-brasil/
+2. 16ª Semana de Infraestrutura da Internet no Brasil debate data centers e bloqueios
+   - Publicação: 2026-12-07 · NIC.br
+   - Fonte: https://www.nic.br/noticia/na-midia/16-semana-de-infraestrutura-da-internet-no-brasil-debate-i-data-centers-i-e-bloqueios/
    - Critério: Termos identificados: Internet. Eixos: revisão temática necessária.
 
 

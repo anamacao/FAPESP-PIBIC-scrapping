@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-04T19:54:17+00:00",
+  "generated_at": "2026-12-11T13:24:16+00:00",
   "dataset": "data/news.csv",
-  "total_records": 861,
-  "published_last_7_days": 36,
+  "total_records": 885,
+  "published_last_7_days": 24,
   "sources": [
     {
       "source_id": "nic",
       "status": "ok",
-      "seen": 489,
-      "new": 0
+      "seen": 491,
+      "new": 13
     },
     {
       "source_id": "edpb",
@@ -20,18 +20,18 @@
       "source_id": "mercociudades",
       "status": "ok",
       "seen": 50,
-      "new": 0
+      "new": 2
     },
     {
       "source_id": "senado_federal",
       "status": "ok",
       "seen": 9,
-      "new": 2
+      "new": 9
     }
   ],
   "notebooks": {
-    "count": 28,
-    "syntax_ok": 28,
+    "count": 29,
+    "syntax_ok": 29,
     "results": [
       {
         "path": "Analise/Agente_curadoria_FAPESP.ipynb",
@@ -43,6 +43,13 @@
       {
         "path": "Analise/agente_fapesp_unificado.ipynb",
         "code_cells": 8,
+        "status": "syntax_ok",
+        "errors": [],
+        "runtime_status": "not_executed"
+      },
+      {
+        "path": "Curadoria/Radar_semanal_FAPESP.ipynb",
+        "code_cells": 4,
         "status": "syntax_ok",
         "errors": [],
         "runtime_status": "not_executed"

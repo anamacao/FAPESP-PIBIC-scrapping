@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-04T19:54:31.461422+00:00",
+  "generated_at": "2026-12-11T13:24:31.387136+00:00",
   "quality": {
-    "input_records": 861,
-    "valid": 861,
-    "unique": 861,
+    "input_records": 885,
+    "valid": 885,
+    "unique": 885,
     "duplicates": 0
   },
   "sources": [
@@ -11,7 +11,7 @@
       "notebook": "workflow semanal: nic",
       "source_id": "nic",
       "status": "ok",
-      "records": 489,
+      "records": 491,
       "pages_ok": 0,
       "pages_requested": 0,
       "method": "",
