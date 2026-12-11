@@ -143,7 +143,19 @@ jobs:
           git add -f data/unified/public_records.csv data/unified/diagnostico.json
           if ! git diff --cached --quiet; then
             git commit -m "Atualiza notícias e diagnóstico semanal FAPESP"
-            git push
+            # Outros fluxos podem publicar no main durante esta coleta.
+            # Rebase preserva esses commits; um conflito interrompe o envio sem sobrescrever dados.
+            for attempt in 1 2 3; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                break
+              fi
+              if [ "$attempt" -eq 3 ]; then
+                echo "Não foi possível publicar o diagnóstico após três tentativas" >&2
+                exit 1
+              fi
+            done
           fi
       - name: Fail when a source or notebook check failed
         shell: bash
