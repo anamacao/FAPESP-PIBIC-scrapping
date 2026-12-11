@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-04",
+  "updated_at": "2026-12-11",
   "description": "Arquivo das seleções editoriais do Radar de governança digital desde 28/08/2026; não integra data/news.csv nem mede as coletas dos scrapers. Os 70 itens do catálogo foram atribuídos às edições do radar, somados a cinco itens que não entraram no catálogo. A data da edição não substitui a data de publicação.",
   "source_catalog": "Catálogo de fontes FAPESP (arquivo de pesquisa; edição consultada em 04/12/2026)",
   "editions": [
@@ -1510,6 +1510,108 @@
           "record_source": "Catálogo de fontes FAPESP (seleção do radar)"
         }
       ]
+    },
+    {
+      "edition_date": "2026-12-11",
+      "items": [
+        {
+          "title": "Política de Governança de Dados na administração pública federal",
+          "author_or_institution": "Governo do Brasil / Ministério da Gestão e da Inovação em Serviços Públicos (MGI)",
+          "publication_date": "2026-12-10",
+          "publication_date_precision": "day",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/governo-do-brasil-estabelece-politica-de-governanca-de-dados-na-administracao-publica-federal",
+          "type": "decreto e atualização oficial",
+          "category": "documento/atualização oficial",
+          "record_source": "Radar de governança digital — seleção da semana",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC",
+            "Sul Global"
+          ],
+          "summary": "Estabelece PGDADOS, Executivos de Dados, registros de referência, interoperabilidade e regras de hospedagem que restringem ambientes externos e internacionais para dados governamentais.",
+          "research_relevance": "Permite analisar como o Brasil combina compartilhamento e interoperabilidade com soberania de dados, criando um modelo doméstico potencialmente mobilizável na cooperação regional.",
+          "evidence_class": "Evidência documental primária de desenho normativo; a influência regional é hipótese a testar.",
+          "access": "aberto"
+        },
+        {
+          "title": "Declaração Especial dos Presidentes do MERCOSUL sobre Inteligência Artificial e Educação",
+          "author_or_institution": "Presidentes dos Estados Partes do MERCOSUL e Estados Associados",
+          "publication_date": "2026-12-04",
+          "publication_date_precision": "day",
+          "url": "https://www.mercosur.int/pt-br/declaracao-especial-dos-presidentes-dos-estados-partes-do-mercosul-e-estados-associados-sobre-inteligencia-artificial-e-educacao",
+          "type": "declaração presidencial regional oficial",
+          "category": "documento/atualização oficial",
+          "record_source": "Radar de governança digital — seleção da semana",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC",
+            "Sul Global"
+          ],
+          "summary": "Reafirma a cooperação regional em IA aplicada à educação e prevê marcos regionais orientadores compatíveis com prioridades e ordenamentos nacionais.",
+          "research_relevance": "Oferece material primário para observar tradução normativa regional e a possível atuação brasileira na articulação entre políticas domésticas e parâmetros do Mercosul.",
+          "evidence_class": "Evidência documental primária do compromisso; implementação e convergência efetiva ainda não demonstradas.",
+          "access": "aberto"
+        },
+        {
+          "title": "Política de Ciência de Dados e de Inteligência Artificial da CGU",
+          "author_or_institution": "Controladoria-Geral da União (CGU)",
+          "publication_date": "2026-12-04",
+          "publication_date_precision": "day",
+          "url": "https://www.gov.br/cgu/pt-br/assuntos/noticias/2026/12/cgu-institui-politica-de-governanca-para-solucoes-de-inteligencia-artificial-e-ciencia-de-dados",
+          "type": "portaria e atualização oficial",
+          "category": "documento/atualização oficial",
+          "record_source": "Radar de governança digital — seleção da semana",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Sul Global"
+          ],
+          "summary": "Institui princípios e estruturas para IA e ciência de dados na CGU, incluindo supervisão humana, rastreabilidade, explicabilidade, avaliação contínua e mitigação de vieses.",
+          "research_relevance": "Estudo de caso de operacionalização brasileira de princípios internacionais de IA e proteção de dados no setor público.",
+          "evidence_class": "Evidência documental primária; a comparação com o AI Act é interpretação analítica.",
+          "access": "aberto"
+        },
+        {
+          "title": "Comunicado Conjunto dos Presidentes dos Estados Partes do MERCOSUL — LXIX Cúpula",
+          "author_or_institution": "Presidentes dos Estados Partes do MERCOSUL",
+          "publication_date": "2026-12-04",
+          "publication_date_precision": "day",
+          "url": "https://www.mercosur.int/en/joint-communique-of-the-presidents-of-the-states-parties-of-mercosur",
+          "type": "comunicado oficial intergovernamental",
+          "category": "documento/atualização oficial",
+          "record_source": "Radar de governança digital — seleção da semana",
+          "themes": [
+            "Mercosul/ALC",
+            "UE–Mercosul"
+          ],
+          "summary": "Registra avanços em assinatura digital no bloco e os primeiros órgãos e fóruns de implementação do Acordo Interino de Comércio MERCOSUL–UE.",
+          "research_relevance": "Permite tratar o inter-regionalismo como prática institucional em implementação e identificar onde temas digitais podem circular entre as duas regiões.",
+          "evidence_class": "Evidência documental primária; impactos regulatórios digitais e liderança brasileira exigem investigação.",
+          "access": "aberto"
+        },
+        {
+          "title": "MGI fortalece soberania digital do Brasil com infraestrutura pública e investimentos em IA",
+          "author_or_institution": "Ministério da Gestão e da Inovação em Serviços Públicos (MGI)",
+          "publication_date": "2026-12-09",
+          "publication_date_precision": "day",
+          "url": "https://www.gov.br/gestao/pt-br/assuntos/noticias/2026/dezembro/mgi-fortalece-soberania-digital-do-brasil-com-infraestrutura-publica-de-tecnologia-e-investimentos-em-inteligencia-artificial",
+          "type": "balanço institucional 2023–2026",
+          "category": "relatório/análise",
+          "record_source": "Radar de governança digital — seleção da semana",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC",
+            "Sul Global"
+          ],
+          "summary": "Consolida iniciativas e números sobre Nuvem de Governo, soluções de IA, INSPIRE, PBIA, supercomputação e segurança cibernética.",
+          "research_relevance": "Ajuda a testar se o Brasil possui capacidade material para atuar como mediador, além da convergência normativa formal.",
+          "evidence_class": "Evidência institucional oficial autodeclarada; não é avaliação independente de impacto.",
+          "access": "aberto",
+          "verification_note": "Balanço institucional do próprio MGI; números e resultados devem ser triangulados antes de inferências causais."
+        }
+      ]
     }
   ]
 }
+
