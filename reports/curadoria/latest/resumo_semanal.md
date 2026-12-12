@@ -1,11 +1,11 @@
 # Curadoria FAPESP — resumo automático
 
-Janela: 2026-12-05 a 2026-12-11 (America/Sao_Paulo).
+Janela: 2026-12-06 a 2026-12-12 (America/Sao_Paulo).
 Escopo textual: title. Regras lexicais editáveis; sem API de IA.
 
 ## Base e cobertura
 
-- scrapers: 885 registros; 24 publicações datadas na janela; 2 candidatas lexicais na janela.
+- scrapers: 896 registros; 35 publicações datadas na janela; 2 candidatas lexicais na janela.
 
 ## Até cinco publicações para leitura
 

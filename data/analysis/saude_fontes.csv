@@ -1,5 +1,5 @@
 notebook,source_id,status,coletados_nesta_rodada,registros_unicos,datas_%,ultima_publicacao,paginas,erros
 workflow semanal: edpb,edpb,ok,16,21,100.0,2026-11-19,0/0,0
-workflow semanal: mercociudades,mercociudades,ok,50,88,100.0,2026-12-10,0/0,0
-workflow semanal: nic,nic,ok,491,651,100.0,2026-12-10,0/0,0
-workflow semanal: senado_federal,senado_federal,ok,9,125,100.0,2026-12-10,0/0,0
+workflow semanal: mercociudades,mercociudades,ok,51,89,100.0,2026-12-11,0/0,0
+workflow semanal: nic,nic,ok,491,654,100.0,2026-12-11,0/0,0
+workflow semanal: senado_federal,senado_federal,ok,7,132,100.0,2026-12-11,0/0,0
