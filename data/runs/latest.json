@@ -1,14 +1,14 @@
 {
-  "generated_at": "2026-12-18T16:21:18+00:00",
+  "generated_at": "2026-12-18T16:55:55+00:00",
   "dataset": "data/news.csv",
-  "total_records": 935,
-  "published_last_7_days": 39,
+  "total_records": 939,
+  "published_last_7_days": 43,
   "sources": [
     {
       "source_id": "nic",
       "status": "ok",
       "seen": 491,
-      "new": 0
+      "new": 3
     },
     {
       "source_id": "edpb",
@@ -25,8 +25,8 @@
     {
       "source_id": "senado_federal",
       "status": "ok",
-      "seen": 11,
-      "new": 4
+      "seen": 10,
+      "new": 1
     }
   ],
   "notebooks": {
