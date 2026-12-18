@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-11",
+  "updated_at": "2026-12-18",
   "description": "Arquivo das seleções editoriais do Radar de governança digital desde 28/08/2026; não integra data/news.csv nem mede as coletas dos scrapers. Os 70 itens do catálogo foram atribuídos às edições do radar, somados a cinco itens que não entraram no catálogo. A data da edição não substitui a data de publicação.",
   "source_catalog": "Catálogo de fontes FAPESP (arquivo de pesquisa; edição consultada em 04/12/2026)",
   "editions": [
@@ -1609,6 +1609,110 @@
           "evidence_class": "Evidência institucional oficial autodeclarada; não é avaliação independente de impacto.",
           "access": "aberto",
           "verification_note": "Balanço institucional do próprio MGI; números e resultados devem ser triangulados antes de inferências causais."
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-12-18",
+      "items": [
+        {
+          "title": "Despacho Decisório CD/ANPD nº 226/2026 — relatórios de transparência do Marco Civil e do ECA Digital",
+          "author_or_institution": "Agência Nacional de Proteção de Dados (ANPD)",
+          "publication_date": "2026-12-16",
+          "publication_date_precision": "day",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-orientacoes-sobre-relatorios-de-transparencia-do-mci-e-atualiza-cronograma-dos-relatorios-do-eca-digital",
+          "type": "despacho decisório e orientação regulatória oficial",
+          "category": "documento/atualização oficial",
+          "record_source": "Radar de governança digital — seleção da semana",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "Define escopo, conteúdo e prazos dos relatórios de transparência do Marco Civil e atualiza o calendário do ECA Digital para plataformas e serviços de IA.",
+          "research_relevance": "Evidencia a expansão da ANPD para prestação de contas de plataformas, moderação, publicidade e riscos sistêmicos.",
+          "evidence_class": "Evidência documental primária; comparação com o DSA e influência regional são interpretações.",
+          "access": "aberto"
+        },
+        {
+          "title": "Análise dos Relatórios de Transparência do ECA Digital — 1º ciclo",
+          "author_or_institution": "Superintendência de Regulação da ANPD",
+          "publication_date": "2026-12-02",
+          "publication_date_precision": "day",
+          "publication_date_note": "Página publicada em 2 de dezembro; relatório técnico e conteúdo analítico disponibilizados ou substancialmente atualizados em 16 de dezembro de 2026.",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/regulacao-pag/relatorios-transparencia-eca-digital-1-ciclo",
+          "type": "relatório de inteligência regulatória",
+          "category": "relatório/análise",
+          "record_source": "Radar de governança digital — seleção da semana",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Mercosul/ALC"
+          ],
+          "summary": "Compara 19 relatórios de plataformas e identifica lacunas de comparabilidade sobre denúncias, moderação, idade, publicidade, consentimento e riscos.",
+          "research_relevance": "Fornece evidência empírica nacional para separar convergência normativa de capacidade de implementação e fiscalização.",
+          "evidence_class": "Análise institucional baseada em documentos das plataformas; não é decisão de conformidade.",
+          "access": "aberto",
+          "verification_note": "A data original da página antecede a edição; a seleção decorre da atualização substantiva registrada em 16/12/2026."
+        },
+        {
+          "title": "Guia Orientativo sobre Mecanismos de Aferição de Idade",
+          "author_or_institution": "Agência Nacional de Proteção de Dados (ANPD)",
+          "publication_date": "2026-12-09",
+          "publication_date_precision": "day",
+          "publication_date_note": "Publicado em 9 de dezembro e modificado em 16 de dezembro de 2026.",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/anpd-publica-guia-sobre-mecanismos-de-afericao-de-idade-e-estende-prazo-para-plataformas-se-adaptarem-a-implantacao-dessas-solucoes",
+          "type": "guia regulatório oficial",
+          "category": "documento/atualização oficial",
+          "record_source": "Radar de governança digital — seleção da semana",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Sul Global"
+          ],
+          "summary": "Estabelece abordagem baseada em risco, requisitos de privacidade, auditabilidade e interoperabilidade e responsabilidades compartilhadas para aferição de idade.",
+          "research_relevance": "Conecta proteção infantil, dados pessoais e governança de plataformas, permitindo comparação com modelos europeus de age assurance.",
+          "evidence_class": "Evidência documental primária; eficácia e proporcionalidade exigem avaliação empírica.",
+          "access": "aberto",
+          "verification_note": "Incluído nesta edição por atualização substantiva e porque ainda não constava no histórico editorial."
+        },
+        {
+          "title": "Europe and Latin America & the Caribbean advance their digital partnership",
+          "author_or_institution": "Serviço Europeu para a Ação Externa (EEAS) / União Europeia",
+          "publication_date": "2026-12-14",
+          "publication_date_precision": "day",
+          "url": "https://www.eeas.europa.eu/eeas/europe-and-latin-america-caribbean-advance-their-digital-partnership_en",
+          "type": "atualização oficial de cooperação birregional",
+          "category": "documento/atualização oficial",
+          "record_source": "Radar de governança digital — seleção da semana",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC",
+            "UE–Mercosul"
+          ],
+          "summary": "Registra direção conjunta de prioridades UE–ALC, o lançamento do CyberSHIELD, 100 acordos empresariais e continuidade do laboratório regulatório DLAB até 2029.",
+          "research_relevance": "Identifica mecanismos concretos de circulação e co-produção regulatória entre União Europeia, Brasil e América Latina.",
+          "evidence_class": "Evidência oficial sobre instrumentos anunciados; resultados e 'propriedade conjunta' devem ser triangulados.",
+          "access": "aberto"
+        },
+        {
+          "title": "Digital rights at the centre of regional debates",
+          "author_or_institution": "International Network of Civil Liberties Organizations (INCLO)",
+          "publication_date": "2026-12-17",
+          "publication_date_precision": "day",
+          "url": "https://inclo.net/latest/digital-rights-at-the-centre-of-regional-debates/",
+          "type": "análise institucional sobre o LACIGF 2026",
+          "category": "relatório/análise",
+          "record_source": "Radar de governança digital — seleção da semana",
+          "themes": [
+            "IA e dados",
+            "Mercosul/ALC",
+            "Sul Global"
+          ],
+          "summary": "Sintetiza debates regionais sobre IA, concentração de poder das plataformas, moderação, proteção infantil e aferição de idade sob uma perspectiva de direitos humanos.",
+          "research_relevance": "Oferece contraponto do Sul Global à importação automática de modelos europeus e à uniformização regional.",
+          "evidence_class": "Interpretação institucional e síntese de debates; não é ato oficial nem artigo revisado por pares.",
+          "access": "aberto"
         }
       ]
     }
