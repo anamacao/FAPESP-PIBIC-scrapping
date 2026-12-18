@@ -1,0 +1,56 @@
+{
+  "commit_github": "33418226",
+  "periodo": [
+    "2026-12-03",
+    "2026-12-18"
+  ],
+  "ambiente": "Busca Expert, todas as bases",
+  "expressoes": 46,
+  "buscas_agrupadas": 6,
+  "ocorrencias": 530,
+  "unicos": 471,
+  "sem_url_normalizada": 0,
+  "novos_lantri": 471,
+  "novos_base_33418226": 470,
+  "linhas_base_33418226": 32607,
+  "uniao_com_base_33418226": 33077,
+  "consultas": [
+    {
+      "eixo": "Mercosul",
+      "consulta": "(\"Mercosul\" \"proteção de dados\") | (\"Mercosur\" \"protección de datos\") | (\"Agenda Digital\" Mercosul) | (\"Agenda Digital\" Mercosur) | (\"Mercosul\" \"governança digital\") | (\"Mercosur\" \"gobernanza digital\") | (\"Mercosul\" \"comércio eletrônico\") | (\"Mercosur\" \"comercio electrónico\") | (\"Mercosul\" \"União Europeia\" dados)",
+      "linhas": 32,
+      "exportado_em": "2026-12-18T11:34:33.512Z"
+    },
+    {
+      "eixo": "Legislacao",
+      "consulta": "(\"Lei Geral de Proteção de Dados\") | (LGPD GDPR) | (LGPD RGPD) | (\"General Data Protection Regulation\" | GDPR) | (\"Reglamento General de Protección de Datos\") | (\"decisão de adequação\") | (\"decisión de adecuación\") | (\"efeito Bruxelas\" | \"Brussels Effect\")",
+      "linhas": 71,
+      "exportado_em": "2026-12-18T11:34:52.246Z"
+    },
+    {
+      "eixo": "Paises",
+      "consulta": "(Argentina \"datos personales\") | (\"Agencia de Acceso a la Información Pública\") | (Argentina \"plataformas digitales\") | (Uruguay \"datos personales\") | (\"Unidad Reguladora y de Control de Datos Personales\") | (Uruguay \"plataformas digitales\") | (Paraguay \"protección de datos\")",
+      "linhas": 157,
+      "exportado_em": "2026-12-18T11:34:59.674Z"
+    },
+    {
+      "eixo": "Plataformas",
+      "consulta": "(\"relatório de transparência\" | \"relatórios de transparência\") | (\"informe de transparencia\" | \"transparency report\") | (Google \"remoção de conteúdo\") | (Meta \"proteção de dados\") | (Amazon \"proteção de dados\") | (Twitter \"proteção de dados\") | (ANPD sanções) | (GDPR multas) | (\"Digital Services Act\") | (\"Marco Civil da Internet\" \"artigo 19\")",
+      "linhas": 37,
+      "exportado_em": "2026-12-18T11:35:04.388Z"
+    },
+    {
+      "eixo": "Percepcao",
+      "consulta": "(\"privacidade\" \"opinião pública\") | (\"privacidade\" pesquisa usuários) | (\"privacidad\" encuesta usuarios) | (\"TIC Domicílios\" privacidade) | (\"Latinobarómetro\" internet) | (\"liberdade de expressão\" \"proteção de dados\") | (\"libertad de expresión\" \"protección de datos\")",
+      "linhas": 43,
+      "exportado_em": "2026-12-18T11:35:07.691Z"
+    },
+    {
+      "eixo": "IA_infancia",
+      "consulta": "(\"verificação de idade\" | \"aferição de idade\") | (\"verificación de edad\" | \"age verification\") | (\"ECA Digital\") | (\"inteligência artificial\" \"proteção de dados\") | (\"inteligencia artificial\" \"protección de datos\")",
+      "linhas": 190,
+      "exportado_em": "2026-12-18T11:35:11.961Z"
+    }
+  ],
+  "metodo": "Busca Expert em todas as bases: 46 expressões agrupadas por OR em seis buscas; resultados não atribuíveis a expressões individuais. CSV contém só metadados e links de fontes públicas, sem trechos nem textos. Deduplicação conservadora por URL; não equivale à triagem temática. O recorte do relatório até 02/12/2026 permanece inalterado."
+}
