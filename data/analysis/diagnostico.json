@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T11:15:10.991001+00:00",
+  "generated_at": "2026-12-18T16:21:37.488812+00:00",
   "quality": {
-    "input_records": 931,
-    "valid": 931,
-    "unique": 931,
+    "input_records": 935,
+    "valid": 935,
+    "unique": 935,
     "duplicates": 0
   },
   "sources": [
@@ -44,7 +44,7 @@
       "notebook": "workflow semanal: senado_federal",
       "source_id": "senado_federal",
       "status": "ok",
-      "records": 16,
+      "records": 11,
       "pages_ok": 0,
       "pages_requested": 0,
       "method": "",

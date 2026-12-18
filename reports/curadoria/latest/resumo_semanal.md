@@ -5,7 +5,7 @@ Escopo textual: title. Regras lexicais editáveis; sem API de IA.
 
 ## Base e cobertura
 
-- scrapers: 931 registros; 35 publicações datadas na janela; 4 candidatas lexicais na janela.
+- scrapers: 935 registros; 39 publicações datadas na janela; 4 candidatas lexicais na janela.
 
 ## Até cinco publicações para leitura
 

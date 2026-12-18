@@ -1,32 +1,32 @@
 {
-  "generated_at": "2026-12-18T11:14:59+00:00",
+  "generated_at": "2026-12-18T16:21:18+00:00",
   "dataset": "data/news.csv",
-  "total_records": 931,
-  "published_last_7_days": 35,
+  "total_records": 935,
+  "published_last_7_days": 39,
   "sources": [
     {
       "source_id": "nic",
       "status": "ok",
       "seen": 491,
-      "new": 13
+      "new": 0
     },
     {
       "source_id": "edpb",
       "status": "ok",
       "seen": 16,
-      "new": 2
+      "new": 0
     },
     {
       "source_id": "mercociudades",
       "status": "ok",
       "seen": 50,
-      "new": 4
+      "new": 0
     },
     {
       "source_id": "senado_federal",
       "status": "ok",
-      "seen": 16,
-      "new": 16
+      "seen": 11,
+      "new": 4
     }
   ],
   "notebooks": {
