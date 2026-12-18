@@ -1,25 +1,35 @@
 # Curadoria FAPESP — resumo automático
 
-Janela: 2026-12-06 a 2026-12-12 (America/Sao_Paulo).
+Janela: 2026-12-12 a 2026-12-18 (America/Sao_Paulo).
 Escopo textual: title. Regras lexicais editáveis; sem API de IA.
 
 ## Base e cobertura
 
-- scrapers: 896 registros; 35 publicações datadas na janela; 2 candidatas lexicais na janela.
+- scrapers: 931 registros; 35 publicações datadas na janela; 4 candidatas lexicais na janela.
 
 ## Até cinco publicações para leitura
 
 Ordem: termos (até 5 pontos), eixos (2 por eixo, até 6), seleção prévia no catálogo (3) e diversidade de eixos (2 por eixo ainda não coberto). A pontuação orienta a leitura.
 
-1. Comitê Gestor da Internet no Brasil: regular redes sociais é "urgente"
-   - Publicação: 2026-12-07 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/comite-gestor-da-internet-no-brasil-regular-redes-sociais-e-urgente/
-   - Critério: Termos identificados: Plataformas, Internet. Eixos: revisão temática necessária.
+1. EDPB adopts opinion on processing of personal data about criminal offences and approves French DPA “GDPR processor” certification criteria as European data protection seal
+   - Publicação: 2026-12-16 · EDPB
+   - Fonte: https://www.edpb.europa.eu/news/edpb-adopts-opinion-on-processing-of-personal-data-about-criminal-offences-and-approves-french_en
+   - Critério: Termos identificados: GDPR, Proteção de dados, EDPB, União Europeia. Eixos: GDPR/LGPD e proteção de dados.
 
-2. 16ª Semana de Infraestrutura da Internet no Brasil debate data centers e bloqueios
-   - Publicação: 2026-12-07 · NIC.br
-   - Fonte: https://www.nic.br/noticia/na-midia/16-semana-de-infraestrutura-da-internet-no-brasil-debate-i-data-centers-i-e-bloqueios/
-   - Critério: Termos identificados: Internet. Eixos: revisão temática necessária.
+2. Congresso terá comissão sobre segurança cibernética e inteligência artificial
+   - Publicação: 2026-12-17 · Senado Federal
+   - Fonte: https://www12.senado.leg.br/noticias/materias/2026/12/17/congresso-tera-comissao-sobre-seguranca-cibernetica-e-inteligencia-artificial
+   - Critério: Termos identificados: Inteligência artificial. Eixos: IA e proteção de dados.
+
+3. End of year message from EDPB Chair Anu Talus
+   - Publicação: 2026-12-18 · EDPB
+   - Fonte: https://www.edpb.europa.eu/news/end-of-year-message-from-edpb-chair-anu-talus_en
+   - Critério: Termos identificados: EDPB. Eixos: GDPR/LGPD e proteção de dados.
+
+4. Brasil soma 535 data centers focados em inteligência artificial
+   - Publicação: 2026-12-15 · NIC.br
+   - Fonte: https://www.nic.br/noticia/na-midia/brasil-soma-535-i-data-centers-i-focados-em-inteligencia-artificial/
+   - Critério: Termos identificados: Inteligência artificial. Eixos: IA e proteção de dados.
 
 
 ## Cuidados de interpretação
