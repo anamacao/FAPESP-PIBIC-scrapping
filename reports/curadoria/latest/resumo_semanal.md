@@ -45,4 +45,5 @@ Ordem: termos (até 5 pontos), eixos (2 por eixo, até 6), seleção prévia no 
 - Datas apenas mensais ou anuais e datas ausentes não entram na seleção semanal.
 - Todas as fontes do catálogo permanecem na base, mesmo sem correspondência lexical no título.
 
+- Fonte senado_federal: failed; ConnectTimeout: HTTPSConnectionPool(host='www12.senado.leg.br', port=443): Max retries exceeded with url: /noticias/ultimas (Caused by ConnectTimeoutError(<HTTPSConnection(host='www12.senado.leg.br', port=443) at 0x7f7a42dc4910>, 'Connection to www12.senado.leg.br timed out. (connect timeout=25)'))
 - O catálogo da curadoria não foi fornecido: estas saídas cobrem somente as notícias dos scrapers.
