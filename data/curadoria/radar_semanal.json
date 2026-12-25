@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "updated_at": "2026-12-18",
+  "updated_at": "2026-12-25",
   "description": "Arquivo das seleções editoriais do Radar de governança digital desde 28/08/2026; não integra data/news.csv nem mede as coletas dos scrapers. Os 70 itens do catálogo foram atribuídos às edições do radar, somados a cinco itens que não entraram no catálogo. A data da edição não substitui a data de publicação.",
   "source_catalog": "Catálogo de fontes FAPESP (arquivo de pesquisa; edição consultada em 04/12/2026)",
   "editions": [
@@ -1715,7 +1715,102 @@
           "access": "aberto"
         }
       ]
+    },
+    {
+      "edition_date": "2026-12-25",
+      "items": [
+        {
+          "title": "Agenda Regulatória da ANPD 2027–2028",
+          "author_or_institution": "ANPD",
+          "publication_date": "2026-12-22",
+          "publication_date_precision": "day",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/noticias/ia-e-ambiente-digital-seguro-estao-entre-as-prioridades-da-agenda-regulatoria-da-anpd-para-2027-2028",
+          "type": "Resolução CD/ANPD nº 37 e apresentação oficial",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados"
+          ],
+          "summary": "A agenda aprovada reúne 21 ações, incluindo dados pessoais no treinamento de IA generativa, reconhecimento facial, design seguro e transparência das plataformas.",
+          "research_relevance": "Atualiza substantivamente a consulta de setembro. Permite acompanhar como a ANPD combina LGPD, Marco Civil e ECA Digital e comparar a sequência brasileira com o GDPR, o DSA e o AI Act.",
+          "evidence_class": "Evidência primária de planejamento aprovado; não equivale a regras já editadas nem comprova influência europeia.",
+          "access": "aberto",
+          "record_source": "Radar de governança digital — seleção da semana"
+        },
+        {
+          "title": "Relatório de consolidação dos resultados do primeiro Sandbox de IA e Proteção de Dados",
+          "author_or_institution": "Comissão do Sandbox / ANPD",
+          "publication_date": "2026-12-23",
+          "publication_date_precision": "day",
+          "url": "https://www.gov.br/anpd/pt-br/assuntos/projetos-acoes-iniciativas/sandbox/sandbox-edicao1/consolidacao-analise-resultados-sandbox-web.pdf/@@display-file/file",
+          "type": "Relatório institucional",
+          "category": "relatório/análise",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados",
+            "Sul Global"
+          ],
+          "summary": "Consolida achados e recomendações regulatórias de três experimentos, nas áreas financeira, de mobilidade e de saúde, com foco em transparência, explicabilidade e proteção de dados.",
+          "research_relevance": "Complementa a metodologia já catalogada. Permite testar se a ANPD produz aprendizados transferíveis a outras autoridades regionais, em vez de apenas adotar referências externas.",
+          "evidence_class": "Evidência primária da experimentação e análise da própria agência; três casos não sustentam generalização.",
+          "access": "aberto",
+          "record_source": "Radar de governança digital — seleção da semana"
+        },
+        {
+          "title": "Coletânea dos artigos vencedores do 4º Prêmio Danilo Doneda",
+          "author_or_institution": "Lis Loureiro Sousa; Nágila Maria Gonçalves do Nascimento; Pedro Henrique Caetano Pedretti Menezes (publicação: ANPD)",
+          "publication_date": "2026-12-22",
+          "publication_date_precision": "day",
+          "url": "https://www.gov.br/anpd/pt-br/centrais-de-conteudo/outros-documentos-e-publicacoes-institucionais/artigos-premio-danilo-doneda-2026.pdf/@@display-file/file",
+          "type": "Coletânea de artigos acadêmicos premiados",
+          "category": "artigo acadêmico",
+          "themes": [
+            "GDPR/LGPD",
+            "IA e dados"
+          ],
+          "summary": "Reúne trabalhos sobre reidentificação, privacidade na criação automatizada de plataformas e proteção de dados desde a concepção no crédito automatizado.",
+          "research_relevance": "Oferece propostas brasileiras para comparar com mecanismos como DPIA, privacy by design e salvaguardas para decisões automatizadas no GDPR.",
+          "evidence_class": "Pesquisa e interpretação acadêmicas; premiação não equivale a revisão por pares em periódico.",
+          "access": "aberto",
+          "record_source": "Radar de governança digital — seleção da semana"
+        },
+        {
+          "title": "Udeco informó sobre cambios en compras web: Nuevo botón de arrepentimiento y 10 días para la devolución",
+          "author_or_institution": "Unidad Defensa del Consumidor / Ministério da Economia e Finanças do Uruguai",
+          "publication_date": "2026-11-12",
+          "publication_date_precision": "day",
+          "url": "https://www.gub.uy/ministerio-economia-finanzas/comunicacion/noticias/udeco-informo-sobre-cambios-compras-web-nuevo-boton-arrepentimiento-10-dias",
+          "type": "Atualização oficial de implementação nacional",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "Mercosul/ALC",
+            "IA e dados"
+          ],
+          "summary": "Apresenta mudanças nacionais no comércio eletrônico e destaca que a Resolução Mercosul nº 17/26 prevê informação sobre o uso de IA e o tratamento de dados associado.",
+          "research_relevance": "Oferece um caso uruguaio para comparar como cada país traduz regras regionais sobre plataformas, sem presumir que a harmonização tenha origem brasileira.",
+          "evidence_class": "Evidência primária da apresentação oficial uruguaia; não comprova incorporação equivalente nos demais países.",
+          "access": "aberto",
+          "record_source": "Radar de governança digital — seleção da semana"
+        },
+        {
+          "title": "Comunicado conjunto — Reunión del Consejo de Comercio MERCOSUR–Unión Europea",
+          "author_or_institution": "Conselho de Comércio Mercosul–União Europeia",
+          "publication_date": "2026-12-03",
+          "publication_date_precision": "day",
+          "url": "https://www.mercosur.int/comunicado-conjunto-reunion-del-consejo-de-comercio-mercosur-union-europea",
+          "type": "Comunicado conjunto birregional",
+          "category": "documento/atualização oficial",
+          "themes": [
+            "UE–Mercosul",
+            "Mercosul/ALC"
+          ],
+          "summary": "O registro próprio do primeiro Conselho de Comércio detalha sua composição, a atuação dos oito subcomitês e o diálogo entre órgãos consultivos da sociedade civil.",
+          "research_relevance": "Complementa o comunicado presidencial já enviado: identifica onde procurar evidência posterior de negociação ou circulação de regras digitais com participação brasileira.",
+          "evidence_class": "Evidência primária da reunião e da arquitetura de implementação; não documenta decisão específica de proteção de dados.",
+          "access": "aberto",
+          "record_source": "Radar de governança digital — seleção da semana"
+        }
+      ]
     }
   ]
 }
-
