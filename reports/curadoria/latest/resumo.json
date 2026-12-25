@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:17:17+00:00",
+  "generated_at": "2026-12-25T17:56:37+00:00",
   "as_of": "2026-12-25",
   "window_start": "2026-12-19",
   "days": 7,
@@ -10,7 +10,7 @@
   "inputs": {
     "scrapers": {
       "path": "/home/runner/work/FAPESP-PIBIC-scrapping/FAPESP-PIBIC-scrapping/data/news.csv",
-      "sha256": "fed5e0bec814576e28f7e470bc565c41790ceeedb84a77dbebe2a871e081bd75"
+      "sha256": "8355f19b6bbd97015ea5023a849f814fa454483f666a8c44f9a9e3ad3f30dc79"
     }
   },
   "corpus": {
@@ -29,13 +29,12 @@
     }
   },
   "warnings": [
-    "Fonte senado_federal: failed; ConnectTimeout: HTTPSConnectionPool(host='www12.senado.leg.br', port=443): Max retries exceeded with url: /noticias/ultimas (Caused by ConnectTimeoutError(<HTTPSConnection(host='www12.senado.leg.br', port=443) at 0x7f7a42dc4910>, 'Connection to www12.senado.leg.br timed out. (connect timeout=25)'))",
     "O catálogo da curadoria não foi fornecido: estas saídas cobrem somente as notícias dos scrapers."
   ],
-  "collection_generated_at": "2026-12-25T17:15:46+00:00",
+  "collection_generated_at": "2026-12-25T17:56:23+00:00",
   "method": "Correspondências lexicais com sinônimos; multilabel; URL canônica deduplicada por corpus; publicação distinta de primeira detecção.",
   "interactive_dashboard": "painel_interativo.html",
   "shortlist_count": 5,
   "combined_unique_documents": 958,
-  "dashboard_sha256": "073725557baace86afffeb33bed946a642c7eb87037a1a4222548d06094e52f6"
+  "dashboard_sha256": "afb0b490301cdfc5f229c27328f2ea5346f54b4e45a5a0d0b24321c1353dece0"
 }

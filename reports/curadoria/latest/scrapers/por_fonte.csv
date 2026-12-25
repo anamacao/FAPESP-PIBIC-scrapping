@@ -2,4 +2,4 @@
 EDPB,23,21,0,0,0,0,ok,
 Mercociudades,94,1,1,0,1,0,ok,
 NIC.br,679,356,9,4,9,0,ok,
-Senado Federal,162,5,9,1,9,0,failed,"ConnectTimeout: HTTPSConnectionPool(host='www12.senado.leg.br', port=443): Max retries exceeded with url: /noticias/ultimas (Caused by ConnectTimeoutError(<HTTPSConnection(host='www12.senado.leg.br', port=443) at 0x7f7a42dc4910>, 'Connection to www12.senado.leg.br timed out. (connect timeout=25)'))"
+Senado Federal,162,5,9,1,9,0,ok,

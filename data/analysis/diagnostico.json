@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T17:17:15.562442+00:00",
+  "generated_at": "2026-12-25T17:56:35.653313+00:00",
   "quality": {
     "input_records": 958,
     "valid": 958,
@@ -43,17 +43,13 @@
     {
       "notebook": "workflow semanal: senado_federal",
       "source_id": "senado_federal",
-      "status": "failed",
-      "records": 0,
+      "status": "ok",
+      "records": 9,
       "pages_ok": 0,
       "pages_requested": 0,
       "method": "",
       "coverage_note": "",
-      "errors": [
-        {
-          "error": "ConnectTimeout: HTTPSConnectionPool(host='www12.senado.leg.br', port=443): Max retries exceeded with url: /noticias/ultimas (Caused by ConnectTimeoutError(<HTTPSConnection(host='www12.senado.leg.br', port=443) at 0x7f7a42dc4910>, 'Connection to www12.senado.leg.br timed out. (connect timeout=25)'))"
-        }
-      ]
+      "errors": []
     }
   ],
   "scope": "Coletas acessíveis nesta execução; títulos e links, sem inferência de conteúdo integral."
