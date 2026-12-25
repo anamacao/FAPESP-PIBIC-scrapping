@@ -1,9 +1,9 @@
 {
-  "generated_at": "2026-12-18T16:56:08.309274+00:00",
+  "generated_at": "2026-12-25T11:53:25.004550+00:00",
   "quality": {
-    "input_records": 939,
-    "valid": 939,
-    "unique": 939,
+    "input_records": 958,
+    "valid": 958,
+    "unique": 958,
     "duplicates": 0
   },
   "sources": [
@@ -11,7 +11,7 @@
       "notebook": "workflow semanal: nic",
       "source_id": "nic",
       "status": "ok",
-      "records": 491,
+      "records": 492,
       "pages_ok": 0,
       "pages_requested": 0,
       "method": "",
@@ -44,7 +44,7 @@
       "notebook": "workflow semanal: senado_federal",
       "source_id": "senado_federal",
       "status": "ok",
-      "records": 10,
+      "records": 9,
       "pages_ok": 0,
       "pages_requested": 0,
       "method": "",

@@ -19,7 +19,9 @@ GDPR,Proteção de dados,2
 GDPR,União Europeia,2
 Inteligência artificial,Plataformas,2
 Inteligência artificial,Privacidade,2
+Inteligência artificial,Proteção de dados,2
 ANPD,Governança digital,1
+ANPD,Inteligência artificial,1
 ANPD,Internet,1
 ANPD,Proteção de dados,1
 Adequação,União Europeia,1
@@ -28,7 +30,6 @@ DSA,EDPB,1
 DSA,GDPR,1
 EDPB,Inteligência artificial,1
 EDPB,Internet,1
-Inteligência artificial,Proteção de dados,1
 Internet,Privacidade,1
 Internet,Soberania digital,1
 Internet,União Europeia,1
